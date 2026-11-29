@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T06:22:35.722Z",
+  "lastUpdated": "2026-11-29T17:30:22.918Z",
   "totalEvents": 2005,
   "source": "Toronto Public Library",
   "events": [
@@ -17672,30 +17672,6 @@
       "locationId": "LE"
     },
     {
-      "id": "tpl_6a58198f82c03c5c17d84f88",
-      "source": "tpl",
-      "title": "STEM Sundays",
-      "description": "Explore a different STEM-themed activity every Sunday the library is open.&nbsp;Topics include robotics, circuitry, building and more! For children aged 6-12 and their caregivers. Drop in.",
-      "location": "S. Walter Stewart",
-      "address": "170 Memorial Park Avenue, Toronto",
-      "startDate": "2026-11-29 14:00",
-      "endDate": "2026-11-29 14:45",
-      "isFree": true,
-      "fee": "Free",
-      "ageGroup": "6-12",
-      "ages": "Ages 6-12",
-      "categories": [
-        "Science & Engineering"
-      ],
-      "isDropIn": true,
-      "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a58198f82c03c5c17d84f88",
-      "phone": "(416) 396-3854",
-      "isRecurring": true,
-      "locationId": "SWS"
-    },
-    {
       "id": "tpl_6ae90e4e035faf0033e0e500",
       "source": "tpl",
       "title": "Sunday Fun this October! ",
@@ -18090,6 +18066,30 @@
       "phone": "(416) 396-8924",
       "isRecurring": true,
       "locationId": "KE"
+    },
+    {
+      "id": "tpl_6ad7703fe06996003a84b4e2",
+      "source": "tpl",
+      "title": "Family Crafternoon",
+      "description": "Join us for a Sunday afternoon of crafting &&nbsp;creating!&nbsp;Projects will vary week to week. All supplies provided &&nbsp;all ages welcome. Drop-in, no registration required.",
+      "location": "High Park",
+      "address": "228 Roncesvalles Avenue, Toronto",
+      "startDate": "2026-11-29 14:00",
+      "endDate": "2026-11-29 15:00",
+      "isFree": true,
+      "fee": "Free",
+      "ageGroup": "6-12",
+      "ages": "Ages 6-12",
+      "categories": [
+        "Crafts & Hobbies"
+      ],
+      "isDropIn": true,
+      "isFull": false,
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6ad7703fe06996003a84b4e2",
+      "phone": "(416) 393-7671",
+      "isRecurring": true,
+      "locationId": "HP"
     },
     {
       "id": "tpl_6ad7bb1af4d1423e2ce3e7a5",
@@ -18589,7 +18589,7 @@
         "Culture, Arts & Entertainment"
       ],
       "isDropIn": false,
-      "isFull": true,
+      "isFull": false,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6ada8f48de300e00451c3525",
       "phone": "(416) 393-7737",
