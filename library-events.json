@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T21:05:06.075Z",
-  "totalEvents": 2085,
+  "lastUpdated": "2026-12-14T13:07:57.354Z",
+  "totalEvents": 2084,
   "source": "Toronto Public Library",
   "events": [
     {
@@ -124,30 +124,6 @@
       "phone": "(416) 395-5960",
       "isRecurring": true,
       "locationId": "WP"
-    },
-    {
-      "id": "tpl_696aba094a9fd98b7f780dfb",
-      "source": "tpl",
-      "title": "Sunday Crafternoon",
-      "description": "Join us for Sunday crafts. Different activity each week. Sundays 12-4:30 pm. Drop-in. Last session of 2026 is December 20. 2027 sessions will start January 3.",
-      "location": "Jones",
-      "address": "118 Jones Avenue, Toronto",
-      "startDate": "2026-12-13 12:00",
-      "endDate": "2026-12-13 16:30",
-      "isFree": true,
-      "fee": "Free",
-      "ageGroup": "0-5",
-      "ages": "Ages 0-5",
-      "categories": [
-        "Crafts & Hobbies"
-      ],
-      "isDropIn": true,
-      "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/696aba094a9fd98b7f780dfb",
-      "phone": "(416) 393-7715",
-      "isRecurring": true,
-      "locationId": "JO"
     },
     {
       "id": "tpl_6a873d9b58433600542ab73b",
@@ -1207,14 +1183,14 @@
       "locationId": "SP"
     },
     {
-      "id": "tpl_6ae0fbea5ea4c386b3eb9d44",
+      "id": "tpl_6a59177f9943bdf31e9f57a2",
       "source": "tpl",
-      "title": "Toddler Time",
-      "description": "Join us for stories, songs and rhymes in this program for children, 19 months to 3 years, and their parents or caregivers. Drop in. No registration required.",
-      "location": "Maryvale",
-      "address": "85 Ellesmere Road, Unit 22, Toronto",
-      "startDate": "2026-12-18 10:30",
-      "endDate": "2026-12-18 11:15",
+      "title": "EarlyON Family Fun Time",
+      "description": "Join us for a fun and interactive play program. Children and their parents/caregivers can access a variety of activities to play and learn together. You will also have opportunities to connect with others or speak to staff about your child's development or parenting needs. Ages 0 to 6 years.&nbsp; Limit of 30 participants",
+      "location": "Dufferin/St.Clair",
+      "address": "1625 Dufferin Street, Toronto",
+      "startDate": "2026-12-16 10:30",
+      "endDate": "2026-12-16 12:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -1225,10 +1201,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6ae0fbea5ea4c386b3eb9d44",
-      "phone": "(416) 396-8931",
+      "url": "https://tpl.bibliocommons.com/events/6a59177f9943bdf31e9f57a2",
+      "phone": "(416) 393-7712",
       "isRecurring": true,
-      "locationId": "MRV"
+      "locationId": "DU"
     },
     {
       "id": "tpl_6afe2b74d164f314d93c951b",
@@ -2410,28 +2386,28 @@
       "locationId": "PA"
     },
     {
-      "id": "tpl_6b0074ef8b254c003adab567",
+      "id": "tpl_6ad665cd9d27a0004551f6a5",
       "source": "tpl",
-      "title": "Winter Craft ",
-      "description": "**Only register if you plan on attending. Frequent cancellations and no shows will be bumped to our waitlist. For phone reminders, register with your phone number** Celebrate the winter season by making a festive craft with us! Ages 0 - 12 The program will take place in the Auditorium located in the basement. Elevator on site. If you have any questions, please call Bendale Branch at 416-396-8910. Information Collection Notice: The personal information on this form is collected by the Toronto Pub",
-      "location": "Bendale",
-      "address": "1515 Danforth Road, Toronto",
-      "startDate": "2026-12-21 14:00",
-      "endDate": "2026-12-21 15:00",
+      "title": "Family Time",
+      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers. Family Time runs from 1:30 to 2:00 pm. Meet at the Children’s Area *or* the Program Room! Drop-in. All families welcome.",
+      "location": "Danforth/Coxwell",
+      "address": "1675 Danforth Ave, Toronto",
+      "startDate": "2026-12-20 13:30",
+      "endDate": "2026-12-20 14:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
       "ages": "Ages 0-5",
       "categories": [
-        "Crafts & Hobbies"
+        "Reading Programs & Storytimes"
       ],
-      "isDropIn": false,
-      "isFull": true,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6b0074ef8b254c003adab567",
-      "phone": "(416) 396-8910",
-      "isRecurring": false,
-      "locationId": "BD"
+      "isDropIn": true,
+      "isFull": false,
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6ad665cd9d27a0004551f6a5",
+      "phone": "(416) 393-7783",
+      "isRecurring": true,
+      "locationId": "DA"
     },
     {
       "id": "tpl_6aff6761e6adc81f2ab35eab",
@@ -3613,28 +3589,28 @@
       "locationId": "MS"
     },
     {
-      "id": "tpl_6b10813b6c2ff6003a1229bc",
+      "id": "tpl_6b0074e38b254c003adab565",
       "source": "tpl",
-      "title": "Community Reading Circle",
-      "description": "Join us this winter break for a cozy community reading circle!&nbsp; We’ll take turns reading aloud from Earl & Worm: Snow Problem and Other Stories by Greg Pizzoli. Follow this unlikely pair as they spend a special, snowy day together and discover that the best birthday gift anyone could ask for is what they already have: friendship.",
-      "location": "Flemingdon Park",
-      "address": "29 St. Dennis Drive, Toronto",
-      "startDate": "2026-12-29 14:00",
-      "endDate": "2026-12-29 15:00",
+      "title": "Holiday Movie - The Nightmare Before Christmas (1993)",
+      "description": "We’re watching a movie to celebrate the holidays. Bring your family, friends, and a snack to get cozy and enjoy “The Nightmare Before Christmas” (1993) a holiday classic. All ages. Drop-in. The program will take place in the Auditorium located in the basement. Elevator on site. If you have any questions, please call Bendale Branch at 416-396-8910.",
+      "location": "Bendale",
+      "address": "1515 Danforth Road, Toronto",
+      "startDate": "2026-12-23 14:00",
+      "endDate": "2026-12-23 16:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
       "ages": "Ages 0-5",
       "categories": [
-        "Book Clubs"
+        "Crafts & Hobbies"
       ],
-      "isDropIn": true,
+      "isDropIn": false,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b10813b6c2ff6003a1229bc",
-      "phone": "(416) 395-5820",
+      "url": "https://tpl.bibliocommons.com/events/6b0074e38b254c003adab565",
+      "phone": "(416) 396-8910",
       "isRecurring": false,
-      "locationId": "FP"
+      "locationId": "BD"
     },
     {
       "id": "tpl_6b106e24df9a8900f9a11fdb",
@@ -4817,14 +4793,14 @@
       "locationId": "QS"
     },
     {
-      "id": "tpl_6af625144896360041d11269",
+      "id": "tpl_69f8c34d43b41b3d00640674",
       "source": "tpl",
       "title": "Family Time",
-      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers. Family Time runs from 10:30 to 11:00am. Children, parents and caregivers are invited to Stay and Play, from 11:00 to 11:30am.&nbsp; Drop-in!",
-      "location": "Palmerston",
-      "address": "560 Palmerston Avenue, Toronto",
-      "startDate": "2027-01-08 10:30",
-      "endDate": "2027-01-08 11:30",
+      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers. Family Time runs from 11am to 11:30am. Children, parents, and caregivers are invited to join us for a fun craft from 11:30am to 12:00pm. DROP-IN! Space is limited",
+      "location": "Albion",
+      "address": "1515 Albion Road, Toronto",
+      "startDate": "2027-01-02 11:00",
+      "endDate": "2027-01-02 12:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -4835,10 +4811,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6af625144896360041d11269",
-      "phone": "(416) 393-7680",
+      "url": "https://tpl.bibliocommons.com/events/69f8c34d43b41b3d00640674",
+      "phone": "(416) 394-5200",
       "isRecurring": true,
-      "locationId": "PM"
+      "locationId": "AB"
     },
     {
       "id": "tpl_6b01f2fa95b0491ca0044931",
@@ -6023,14 +5999,14 @@
       "locationId": "GW"
     },
     {
-      "id": "tpl_6aaad870f9ed2e0038512739",
+      "id": "tpl_6af625860ad4ed003a02c45a",
       "source": "tpl",
-      "title": "Family Time",
-      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers. Family Time runs from 10:30&nbsp;to 11:30 am. Drop in. No registration required, but space is limited.&nbsp;",
-      "location": "Fairview",
-      "address": "35 Fairview Mall Drive, Toronto",
-      "startDate": "2027-01-16 10:30",
-      "endDate": "2027-01-16 11:30",
+      "title": "Toddler Time",
+      "description": "Join us for stories, songs and rhymes in this program for children, 19 months to 3 years, and their parents or caregivers. Toddler Time&nbsp;runs from 10:30 to 11:00am. Children, parents and caregivers are invited to Stay and Play, from 11:00 to 11:30am. Drop-in!",
+      "location": "Palmerston",
+      "address": "560 Palmerston Avenue, Toronto",
+      "startDate": "2027-01-13 10:30",
+      "endDate": "2027-01-13 11:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -6041,10 +6017,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6aaad870f9ed2e0038512739",
-      "phone": "(416) 395-5750",
+      "url": "https://tpl.bibliocommons.com/events/6af625860ad4ed003a02c45a",
+      "phone": "(416) 393-7680",
       "isRecurring": true,
-      "locationId": "FV"
+      "locationId": "PM"
     },
     {
       "id": "tpl_6b186787f73c4c0284f5df84",
@@ -7228,14 +7204,14 @@
       "locationId": "SP"
     },
     {
-      "id": "tpl_6b01ef816d7b4d002c68250c",
+      "id": "tpl_6b144546c3c08a003369d349",
       "source": "tpl",
       "title": "Family Time",
-      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers. This is a drop-in program. No registration required.",
-      "location": "Taylor Memorial",
-      "address": "1440 Kingston Road, Toronto",
-      "startDate": "2027-01-25 10:30",
-      "endDate": "2027-01-25 11:00",
+      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers.&nbsp;",
+      "location": "Queen/Saulter",
+      "address": "765 Queen Street East, Toronto",
+      "startDate": "2027-01-20 10:45",
+      "endDate": "2027-01-20 11:15",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -7246,10 +7222,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b01ef816d7b4d002c68250c",
-      "phone": "(416) 396-8939",
+      "url": "https://tpl.bibliocommons.com/events/6b144546c3c08a003369d349",
+      "phone": "(416) 393-7723",
       "isRecurring": true,
-      "locationId": "TA"
+      "locationId": "QS"
     },
     {
       "id": "tpl_6aa815d17825b4006406c79d",
@@ -8428,28 +8404,28 @@
       "locationId": "MAL"
     },
     {
-      "id": "tpl_6b186446821b6e002c10f35b",
+      "id": "tpl_6b09aceca2cc91003a50a250",
       "source": "tpl",
-      "title": "Baby Time",
-      "description": "Join us for bouncing rhymes, songs and stories in this program for babies, birth to 18 months, and their parents or caregivers. Baby Time runs from 10:00 to 10:30; Stay and Play runs from 10:30 to 11:00. Drop-in.",
-      "location": "Richview",
-      "address": "1806 Islington Avenue, Toronto",
-      "startDate": "2027-02-02 10:00",
-      "endDate": "2027-02-02 10:30",
+      "title": "EarlyON Play & Learn",
+      "description": "This is a free, drop-in program where children and their parents or caregivers can enjoy play-based learning, creative activities, games, and stories and songs while learning about the stages of child development. Registration required upon arrival for new clients.",
+      "location": "Barbara Frum",
+      "address": "20 Covington Road, Toronto",
+      "startDate": "2027-01-28 10:00",
+      "endDate": "2027-01-28 12:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
       "ages": "Ages 0-5",
       "categories": [
-        "Reading Programs & Storytimes"
+        "Culture, Arts & Entertainment"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b186446821b6e002c10f35b",
-      "phone": "(416) 394-5120",
+      "url": "https://tpl.bibliocommons.com/events/6b09aceca2cc91003a50a250",
+      "phone": "(416) 395-5440",
       "isRecurring": true,
-      "locationId": "RI"
+      "locationId": "BF"
     },
     {
       "id": "tpl_6b1484bd8565fe1721cd44a4",
@@ -9629,14 +9605,14 @@
       "locationId": "HP"
     },
     {
-      "id": "tpl_6b144546c3c08a003369d34c",
+      "id": "tpl_6adbb6979d27a0004552ed74",
       "source": "tpl",
       "title": "Family Time",
-      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers.&nbsp;",
-      "location": "Queen/Saulter",
-      "address": "765 Queen Street East, Toronto",
-      "startDate": "2027-02-10 10:45",
-      "endDate": "2027-02-10 11:15",
+      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers. Family Time runs from 10:30 to 11:00 am. Children, parents and caregivers are invited to Stay and Play, from 11:00 to 11:30.&nbsp; Drop-in. Space is limited.",
+      "location": "S. Walter Stewart",
+      "address": "170 Memorial Park Avenue, Toronto",
+      "startDate": "2027-02-06 10:30",
+      "endDate": "2027-02-06 11:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -9647,10 +9623,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b144546c3c08a003369d34c",
-      "phone": "(416) 393-7723",
+      "url": "https://tpl.bibliocommons.com/events/6adbb6979d27a0004552ed74",
+      "phone": "(416) 396-3854",
       "isRecurring": true,
-      "locationId": "QS"
+      "locationId": "SWS"
     },
     {
       "id": "tpl_6a9884a9be148200298c03be",
@@ -10834,28 +10810,28 @@
       "locationId": "EN"
     },
     {
-      "id": "tpl_6b18527ed1d542002ccc5dd5",
+      "id": "tpl_6b0ae9ba12cb5700450914eb",
       "source": "tpl",
-      "title": "Family Movies - Toy Story 5",
-      "description": "Every other Saturday Cliffcrest will be screening a free family friendly movie! This months' movie: Toy Story 5 The toys are back in Disney and Pixar's, Toy Story 5,&nbsp;and this time it's Toy meets Tech. Woody, Buzz Lightyear, Jessie, and the rest of the gang's jobs are challenged when they come face-to-face with Lilypad, a brand-new tablet device that arrives with her own disruptive ideas about what is best for their kid, Bonnie. Will playtime ever be the same?",
-      "location": "Cliffcrest",
-      "address": "3017 Kingston Road, Toronto",
-      "startDate": "2027-02-20 11:00",
-      "endDate": "2027-02-20 13:00",
+      "title": "L'Heure du conte / French Storytime",
+      "description": "Rejoignez-nous pour des histoires, des chansons et des comptines en français pour les enfants âgés de 0 à 5 ans, accompagnés de leurs parents et responsables. Les familles sont invitées à rester et à jouer pour 30 minutes supplémentaires après la conclusion du programme. Enjoy stories, songs and rhymes in French at a staff-led story time&nbsp;for children age 0-5 with their parents and caregivers. Families are welcome to \"stay and play\" for an additional 30 minutes following the program. -------",
+      "location": "S. Walter Stewart",
+      "address": "170 Memorial Park Avenue, Toronto",
+      "startDate": "2027-02-16 10:30",
+      "endDate": "2027-02-16 11:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
       "ages": "Ages 0-5",
       "categories": [
-        "Culture, Arts & Entertainment"
+        "Reading Programs & Storytimes"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b18527ed1d542002ccc5dd5",
-      "phone": "(416) 396-8916",
-      "isRecurring": false,
-      "locationId": "CC"
+      "url": "https://tpl.bibliocommons.com/events/6b0ae9ba12cb5700450914eb",
+      "phone": "(416) 396-3975",
+      "isRecurring": true,
+      "locationId": "SWS"
     },
     {
       "id": "tpl_6b1b0f6ea2cc91003a559c1c",
@@ -12038,14 +12014,14 @@
       "locationId": "MAL"
     },
     {
-      "id": "tpl_6a9884a9be148200298c03c1",
+      "id": "tpl_6b1b305f14ad16002cb9f4c1",
       "source": "tpl",
-      "title": "Family Time",
-      "description": "Join us for rhymes, songs and stories for children from 0-5, with their parents or caregivers. A fun activity, game or craft to follow. Children, parents and caregivers are invited to Stay and Play.",
-      "location": "McGregor Park",
-      "address": "2219 Lawrence Avenue East, Toronto",
-      "startDate": "2027-03-03 11:00",
-      "endDate": "2027-03-03 11:45",
+      "title": "EarlyON Family Fun Time",
+      "description": "Join us for a fun and interactive play program. Children and their parents/caregivers can access a variety of activities to play and learn together. You will also have opportunities to connect with others or speak to staff about your child's development or parenting needs. Ages 0 to 6 years. Drop-in. Limit of 30 participant",
+      "location": "Dufferin/St.Clair",
+      "address": "1625 Dufferin Street, Toronto",
+      "startDate": "2027-02-26 10:00",
+      "endDate": "2027-02-26 12:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -12056,10 +12032,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a9884a9be148200298c03c1",
-      "phone": "(416) 396-8935",
+      "url": "https://tpl.bibliocommons.com/events/6b1b305f14ad16002cb9f4c1",
+      "phone": "(416) 393-7712",
       "isRecurring": true,
-      "locationId": "MCG"
+      "locationId": "DU"
     },
     {
       "id": "tpl_6b1884457e8dd0230b8e4b1f",
@@ -13243,30 +13219,28 @@
       "locationId": "BUR"
     },
     {
-      "id": "tpl_6b19881ca84e8629f79816d1",
+      "id": "tpl_6b1b305f14ad16002cb9f4c3",
       "source": "tpl",
-      "title": "S.T.E.M SUNDAYS",
-      "description": "Come in and have fun exploring various building materials and technologies.",
-      "location": "Highland Creek",
-      "address": "3550 Ellesmere Road, Toronto",
-      "startDate": "2027-03-21 14:00",
-      "endDate": "2027-03-21 15:00",
+      "title": "EarlyON Family Fun Time",
+      "description": "Join us for a fun and interactive play program. Children and their parents/caregivers can access a variety of activities to play and learn together. You will also have opportunities to connect with others or speak to staff about your child's development or parenting needs. Ages 0 to 6 years. Drop-in. Limit of 30 participant",
+      "location": "Dufferin/St.Clair",
+      "address": "1625 Dufferin Street, Toronto",
+      "startDate": "2027-03-12 10:00",
+      "endDate": "2027-03-12 12:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
       "ages": "Ages 0-5",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Science & Engineering"
+        "Reading Programs & Storytimes"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b19881ca84e8629f79816d1",
-      "phone": "(416) 396-8876",
+      "url": "https://tpl.bibliocommons.com/events/6b1b305f14ad16002cb9f4c3",
+      "phone": "(416) 393-7712",
       "isRecurring": true,
-      "locationId": "HC"
+      "locationId": "DU"
     },
     {
       "id": "tpl_6b11bf9c821b6e002c0dfdb7",
@@ -14447,14 +14421,14 @@
       "locationId": "WS"
     },
     {
-      "id": "tpl_6b10a7ddae0a8e0110bf8985",
+      "id": "tpl_6b109b456c2ff6003a1232a9",
       "source": "tpl",
-      "title": "Together Time",
-      "description": "This is a program for parents and caregivers with children from birth - 6 years. Families have the opportunity to socialize while children develop new skills in an early learning environment. There will not be a program on Wednesday, December 30, 2026.",
-      "location": "Burrows Hall",
-      "address": "1081 Progress Ave, Toronto",
-      "startDate": "2027-04-21 13:00",
-      "endDate": "2027-04-21 15:00",
+      "title": "EarlyON Together Time",
+      "description": "This is a program for parents and caregivers with children from birth - 6 years. Families have the opportunity to socialize while children develop new skills in an early learning environment. This program is offered in partnership with the Malvern Family Resource Centre (MFRC) . This is a drop-in program.&nbsp;No registration required.",
+      "location": "Woodside Square",
+      "address": "1571 Sandhurst Circle, Toronto",
+      "startDate": "2027-04-07 09:30",
+      "endDate": "2027-04-07 11:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -14465,10 +14439,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b10a7ddae0a8e0110bf8985",
-      "phone": "(416) 396-8740",
+      "url": "https://tpl.bibliocommons.com/events/6b109b456c2ff6003a1232a9",
+      "phone": "(416) 396-8979",
       "isRecurring": true,
-      "locationId": "BUR"
+      "locationId": "WS"
     },
     {
       "id": "tpl_6b1b305f14ad16002cb9f4c8",
@@ -15650,28 +15624,28 @@
       "locationId": "PU"
     },
     {
-      "id": "tpl_6a9884a9be148200298c03cd",
+      "id": "tpl_6b17157ed1d542002ccc1fc2",
       "source": "tpl",
-      "title": "Family Time",
-      "description": "Join us for rhymes, songs and stories for children from 0-5, with their parents or caregivers. A fun activity, game or craft to follow. Children, parents and caregivers are invited to Stay and Play.",
-      "location": "McGregor Park",
-      "address": "2219 Lawrence Avenue East, Toronto",
-      "startDate": "2027-05-26 11:00",
-      "endDate": "2027-05-26 11:45",
+      "title": "EarlyON Baby Lap Time",
+      "description": "Join us for weekly discussions on parenting and infant care. Meet other parents, learn new songs, rhymes and finger plays, and foster bonding with your baby! Ages 0 to 11 months. Drop-in.",
+      "location": "Dufferin/St.Clair",
+      "address": "1625 Dufferin Street, Toronto",
+      "startDate": "2027-05-10 10:30",
+      "endDate": "2027-05-10 12:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
       "ages": "Ages 0-5",
       "categories": [
-        "Reading Programs & Storytimes"
+        "Culture, Arts & Entertainment"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a9884a9be148200298c03cd",
-      "phone": "(416) 396-8935",
+      "url": "https://tpl.bibliocommons.com/events/6b17157ed1d542002ccc1fc2",
+      "phone": "(416) 393-7712",
       "isRecurring": true,
-      "locationId": "MCG"
+      "locationId": "DU"
     },
     {
       "id": "tpl_6a7b7e011401fd00606c0942",
@@ -16852,14 +16826,14 @@
       "locationId": "RI"
     },
     {
-      "id": "tpl_6af21681f9d28050ccb24ac0",
+      "id": "tpl_6ae2132d901b02002cc5b398",
       "source": "tpl",
-      "title": "Macaulay Family Drop-In",
-      "description": "Join the Macaulay Child Development Centre Wednesday mornings&nbsp;(10:30-12:30)&nbsp;for Play & Learn! This weekly program is for parents, caregivers and their children (ages 0-6) to socialize with others in an interactive learning environment. Children will learn, explore, communicate and understand new concepts to help expand their knowledge through play-based and guided activities.&nbsp;Expect a story time from Annette Street Library staff on the first Wednesday and the last Thursday of each",
-      "location": "Annette Street",
-      "address": "145 Annette Street, Toronto",
-      "startDate": "2027-06-30 10:30",
-      "endDate": "2027-06-30 12:30",
+      "title": "Sunday Family Time",
+      "description": "Join us for stories, songs, rhymes, and crafts for children from birth to 5 years old with their parents or caregivers. Drop in. No registration required.",
+      "location": "Goldhawk Park",
+      "address": "295 Alton Towers Circle, Toronto",
+      "startDate": "2027-06-13 13:00",
+      "endDate": "2027-06-13 14:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -16870,10 +16844,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6af21681f9d28050ccb24ac0",
-      "phone": "(416) 783-7298 ext. 404",
+      "url": "https://tpl.bibliocommons.com/events/6ae2132d901b02002cc5b398",
+      "phone": "(416) 396-8964",
       "isRecurring": true,
-      "locationId": "AN"
+      "locationId": "GHP"
     },
     {
       "id": "tpl_6b10a7ddae0a8e0110bf898f",
@@ -18052,14 +18026,14 @@
       "locationId": "FV"
     },
     {
-      "id": "tpl_6af21681f9d28050ccb24acc",
+      "id": "tpl_6b11c9386c2ff6003a126c34",
       "source": "tpl",
-      "title": "Macaulay Family Drop-In",
-      "description": "Join the Macaulay Child Development Centre Wednesday mornings&nbsp;(10:30-12:30)&nbsp;for Play & Learn! This weekly program is for parents, caregivers and their children (ages 0-6) to socialize with others in an interactive learning environment. Children will learn, explore, communicate and understand new concepts to help expand their knowledge through play-based and guided activities.&nbsp;Expect a story time from Annette Street Library staff on the first Wednesday and the last Thursday of each",
-      "location": "Annette Street",
-      "address": "145 Annette Street, Toronto",
-      "startDate": "2027-09-22 10:30",
-      "endDate": "2027-09-22 12:30",
+      "title": "Sunday Family Time",
+      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers. Family Time runs from 2:00pm to 2:30pm .&nbsp;",
+      "location": "Spadina Road",
+      "address": "10 Spadina Road, Toronto",
+      "startDate": "2027-08-08 14:00",
+      "endDate": "2027-08-08 14:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -18070,10 +18044,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6af21681f9d28050ccb24acc",
-      "phone": "(416) 783-7298 ext. 404",
+      "url": "https://tpl.bibliocommons.com/events/6b11c9386c2ff6003a126c34",
+      "phone": "(416) 393-7666",
       "isRecurring": true,
-      "locationId": "AN"
+      "locationId": "SP"
     },
     {
       "id": "tpl_6aaad870f9ed2e003851275d",
@@ -19252,14 +19226,14 @@
       "locationId": "FV"
     },
     {
-      "id": "tpl_6aaad870f9ed2e003851278d",
+      "id": "tpl_6ae2132d901b02002cc5b3a3",
       "source": "tpl",
-      "title": "Family Time",
-      "description": "Join us for stories, songs, rhymes and activities in this program for children ages 5 and under and their parents or caregivers. Family Time runs from 10:30&nbsp;to 11:30 am. Drop in. No registration required, but space is limited.&nbsp;",
-      "location": "Fairview",
-      "address": "35 Fairview Mall Drive, Toronto",
-      "startDate": "2028-08-26 10:30",
-      "endDate": "2028-08-26 11:30",
+      "title": "Sunday Family Time",
+      "description": "Join us for stories, songs, rhymes, and crafts for children from birth to 5 years old with their parents or caregivers. Drop in. No registration required.",
+      "location": "Goldhawk Park",
+      "address": "295 Alton Towers Circle, Toronto",
+      "startDate": "2027-12-05 13:00",
+      "endDate": "2027-12-05 14:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "0-5",
@@ -19270,10 +19244,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6aaad870f9ed2e003851278d",
-      "phone": "(416) 395-5750",
+      "url": "https://tpl.bibliocommons.com/events/6ae2132d901b02002cc5b3a3",
+      "phone": "(416) 396-8964",
       "isRecurring": true,
-      "locationId": "FV"
+      "locationId": "GHP"
     },
     {
       "id": "tpl_6aaad870f9ed2e003851278e",
@@ -19804,30 +19778,6 @@
       "phone": "(416) 395-5960",
       "isRecurring": true,
       "locationId": "WP"
-    },
-    {
-      "id": "tpl_696aba094a9fd98b7f780dfb",
-      "source": "tpl",
-      "title": "Sunday Crafternoon",
-      "description": "Join us for Sunday crafts. Different activity each week. Sundays 12-4:30 pm. Drop-in. Last session of 2026 is December 20. 2027 sessions will start January 3.",
-      "location": "Jones",
-      "address": "118 Jones Avenue, Toronto",
-      "startDate": "2026-12-13 12:00",
-      "endDate": "2026-12-13 16:30",
-      "isFree": true,
-      "fee": "Free",
-      "ageGroup": "6-12",
-      "ages": "Ages 6-12",
-      "categories": [
-        "Crafts & Hobbies"
-      ],
-      "isDropIn": true,
-      "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/696aba094a9fd98b7f780dfb",
-      "phone": "(416) 393-7715",
-      "isRecurring": true,
-      "locationId": "JO"
     },
     {
       "id": "tpl_6a84927e4c610f00389536e8",
@@ -20922,28 +20872,28 @@
       "locationId": "LS"
     },
     {
-      "id": "tpl_6b005ad5682b471c94d0b205",
+      "id": "tpl_6af3764f22b92c0041a8e315",
       "source": "tpl",
-      "title": "Holiday Movie Day at Riverdale - Elf",
-      "description": "Continue your holiday celebrations with this hilarious comedy classic: Elf.&nbsp; A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit. 2003, Rated G, 1h 37m.&nbsp;",
-      "location": "Riverdale",
-      "address": "370 Broadview Avenue, Toronto",
-      "startDate": "2026-12-16 18:00",
-      "endDate": "2026-12-16 19:45",
+      "title": "After School Programs: December",
+      "description": "For the month of December, we have a variety of winter-themed after school programs: December 1st: Festive Button Making December 8th: Snowflake and snowman making December 15th: Winter Perler Bead crafts All programs are for ages 6-12.&nbsp; Drop in.",
+      "location": "Forest Hill",
+      "address": "700 Eglinton Avenue West, Toronto",
+      "startDate": "2026-12-15 16:00",
+      "endDate": "2026-12-15 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Culture, Arts & Entertainment"
+        "Crafts & Hobbies"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b005ad5682b471c94d0b205",
-      "phone": "(416) 393-7720",
-      "isRecurring": false,
-      "locationId": "RD"
+      "url": "https://tpl.bibliocommons.com/events/6af3764f22b92c0041a8e315",
+      "phone": "(416) 393-7706",
+      "isRecurring": true,
+      "locationId": "FH"
     },
     {
       "id": "tpl_6b073a4b2e92520090b3c008",
@@ -22166,31 +22116,28 @@
       "locationId": "CC"
     },
     {
-      "id": "tpl_6acfc46711bbf300684c06d9",
+      "id": "tpl_6af63f049bd80b0045190bdf",
       "source": "tpl",
-      "title": "STEAM Lab",
-      "description": "Join us for our weekly STEAM Lab (Ages 6-12) , where kids can explore science, technology, engineering, art, and math through fun, hands-on activities. From building simple robots and experimenting with Snap Circuits to creative design challenges and more, there’s always something new to discover. Activities change each week, so there’s always something new to explore!",
-      "location": "Hillcrest",
-      "address": "5801 Leslie Street, Toronto",
-      "startDate": "2026-12-20 14:00",
-      "endDate": "2026-12-20 15:00",
+      "title": "Holiday Movie Magic: Mickey's Christmas Carol ",
+      "description": "Join us Saturday&nbsp;morning to watch the&nbsp;classic Disney holiday movie Mickey's Christmas Carol (1983). Drop-in | 26 minutes | Rated G",
+      "location": "Dufferin/St.Clair",
+      "address": "1625 Dufferin Street, Toronto",
+      "startDate": "2026-12-19 11:00",
+      "endDate": "2026-12-19 11:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Games & Sports",
-        "Science & Engineering"
+        "Culture, Arts & Entertainment"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6acfc46711bbf300684c06d9",
-      "phone": "(416) 395-5830",
-      "isRecurring": true,
-      "locationId": "HIL"
+      "url": "https://tpl.bibliocommons.com/events/6af63f049bd80b0045190bdf",
+      "phone": "(416) 393-7712",
+      "isRecurring": false,
+      "locationId": "DU"
     },
     {
       "id": "tpl_6ab4544c4852aa18b5b08af8",
@@ -23377,28 +23324,28 @@
       "locationId": "DM"
     },
     {
-      "id": "tpl_6aff31b36d7b4d002c67dc20",
+      "id": "tpl_6b0739885cf36500684c5fd6",
       "source": "tpl",
-      "title": "Movie Afternoon: The Polar Express",
-      "description": "Join us at the library for a special screening of The Polar Express ! On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express. Bring your family or friends and enjoy an afternoon holiday movie. Bring your own snacks! All ages are welcome. Drop in until room capacity.",
-      "location": "Brentwood",
-      "address": "36 Brentwood Road North, Toronto",
-      "startDate": "2026-12-23 14:00",
-      "endDate": "2026-12-23 15:30",
+      "title": "Scavenger Hunt Tuesdays",
+      "description": "Join us anytime of the day every Tuesday of the month; try your best to find all of the items hidden around the library’s children section each Tuesday. Find them all and win a fun prize! Time: 9:00 – 8:00 PM All Ages, Families Drop in, no registration required. Information Collection Notice: The personal information on this form is collected by the Toronto Public Library under the Public Libraries Act, sections 20(a), 20(c), and 20(d). The information will only be used for event and program reg",
+      "location": "Thorncliffe",
+      "address": "48 Thorncliffe Park Drive, Toronto",
+      "startDate": "2026-12-22 09:00",
+      "endDate": "2026-12-22 20:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Culture, Arts & Entertainment"
+        "Crafts & Hobbies"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6aff31b36d7b4d002c67dc20",
-      "phone": "(416) 394-5240",
-      "isRecurring": false,
-      "locationId": "BR"
+      "url": "https://tpl.bibliocommons.com/events/6b0739885cf36500684c5fd6",
+      "phone": "(416) 396-3865",
+      "isRecurring": true,
+      "locationId": "TH"
     },
     {
       "id": "tpl_6b00ec42e6adc81f2ab3840f",
@@ -24594,14 +24541,14 @@
       "locationId": "SI"
     },
     {
-      "id": "tpl_6b01c13469e1ca1858499bfb",
+      "id": "tpl_6b0c7d9ec3c08a0033685105",
       "source": "tpl",
-      "title": "WonderPhil Magic Show!",
-      "description": "Come see the amazing WonderPhil Magic Show, packed with laughs, audience participation and incredible tricks that promote the enjoyment of books and reading! For children and their families. Space is limited.&nbsp;Tickets will be handed out 30 mins before the program at the reference desk.",
-      "location": "Leaside",
-      "address": "165 McRae Drive, Toronto",
-      "startDate": "2026-12-30 14:00",
-      "endDate": "2026-12-30 14:45",
+      "title": "Kids' Movie: Toy Story 5 (2026)",
+      "description": "Woody, Buzz Lightyear, Jessie and the rest of the gang's jobs are challenged when they come face-to-face with Lilypad, a brand-new tablet device that arrives with her own disruptive ideas about what is best for their kid, Bonnie. Will playtime ever be the same? (Run time 1h 42m) Drop-in, no registration.&nbsp;",
+      "location": "Eglinton Square",
+      "address": "1 Eglinton Square, Unit 126, Toronto",
+      "startDate": "2026-12-28 14:00",
+      "endDate": "2026-12-28 16:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
@@ -24612,10 +24559,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b01c13469e1ca1858499bfb",
-      "phone": "(416) 396-3835",
+      "url": "https://tpl.bibliocommons.com/events/6b0c7d9ec3c08a0033685105",
+      "phone": "(416) 396-8920",
       "isRecurring": false,
-      "locationId": "LE"
+      "locationId": "ES"
     },
     {
       "id": "tpl_6b045acc32ce6d08d54cf44a",
@@ -25819,31 +25766,28 @@
       "locationId": "HP"
     },
     {
-      "id": "tpl_6a920995392e9c02993ce4a7",
+      "id": "tpl_6b15a77c8565fe1721cd5832",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Drop-in. No registration required.",
-      "location": "North York Central Library",
-      "address": "5120 Yonge Street, Toronto",
-      "startDate": "2027-01-07 16:00",
-      "endDate": "2027-01-07 17:00",
+      "title": "LEGO Challenge",
+      "description": "Join&nbsp;us for an afternoon of LEGO building. Try one of our challenge builds. Get creative and build your own designs. Drop in. For ages 6-12.",
+      "location": "Daniel G. Hill",
+      "address": "620 Jane Street, Toronto",
+      "startDate": "2027-01-03 14:00",
+      "endDate": "2027-01-03 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Science & Engineering"
+        "Crafts & Hobbies"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a920995392e9c02993ce4a7",
-      "phone": "(416) 395-5630",
-      "isRecurring": true,
-      "locationId": "CL"
+      "url": "https://tpl.bibliocommons.com/events/6b15a77c8565fe1721cd5832",
+      "phone": "(416) 394-1014",
+      "isRecurring": false,
+      "locationId": "DGH"
     },
     {
       "id": "tpl_6a90a02760ccaf01c0218140",
@@ -27071,28 +27015,28 @@
       "locationId": "ST"
     },
     {
-      "id": "tpl_6b1c639823be962fea18f801",
+      "id": "tpl_6b11b0b06b3c4a085b6c20b6",
       "source": "tpl",
-      "title": "PA Day Board Games and Crafts",
-      "description": "Come over with friends and have fun playing board games or get busy with crafts.&nbsp; Supplies will be provided. For children ages 6-12. If you wish to join your child, you need to be registered! Information Collection Notice: The personal information on this form is collected by the Toronto Public Library under the Public Libraries Act, sections 20(a), 20(c), and 20(d). The information will only be used for event and program registration, delivery and evaluation. Questions about how the librar",
-      "location": "Mount Pleasant",
-      "address": "599 Mt. Pleasant Road, Toronto",
-      "startDate": "2027-01-15 14:30",
-      "endDate": "2027-01-15 15:30",
+      "title": "After School Digital Painting",
+      "description": "In this introductory workshop participants will be able to explore the painting tools used to create digital art while using the WACOM Intuos tablet and pen. Space is limited.&nbsp;Bring a USB stick if you'd like to save your work!",
+      "location": "Forest Hill",
+      "address": "700 Eglinton Avenue West, Toronto",
+      "startDate": "2027-01-12 15:45",
+      "endDate": "2027-01-12 16:45",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Games & Sports"
+        "Audio & Visual"
       ],
       "isDropIn": false,
       "isFull": false,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6b1c639823be962fea18f801",
-      "phone": "(416) 393-7737",
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6b11b0b06b3c4a085b6c20b6",
+      "phone": "(416) 393-7706",
       "isRecurring": false,
-      "locationId": "MP"
+      "locationId": "FH"
     },
     {
       "id": "tpl_6aea225e30b4d5b2f42ba80e",
@@ -28331,28 +28275,30 @@
       "locationId": "PL"
     },
     {
-      "id": "tpl_6b04930b8b254c003adb6dce",
+      "id": "tpl_6ac92b0ee06996003a827e90",
       "source": "tpl",
-      "title": "Sunday Dash and Dots",
-      "description": "Join us for a fun afternoon of robotics! Learn how to control, code and move your robots. Registration is required.&nbsp;For ages 4-8 only (children outside of this age range will not be able to participate).&nbsp; *For all registered Children's programs at Malvern, there is a grace period of 10 minutes. After the first 10 minutes of a program, spots will be given to waiting customers.* Information Collection Notice: The personal information on this form is collected by the Toronto Public Librar",
-      "location": "Malvern",
-      "address": "30 Sewells Road, Toronto",
-      "startDate": "2027-01-24 14:00",
-      "endDate": "2027-01-24 15:00",
+      "title": "Chess Club",
+      "description": "Drop-in for a friendly game of chess every Tuesday evening! All skill levels are welcome. Chess sets are provided.",
+      "location": "Eatonville",
+      "address": "430 Burnhampthorpe Road, Toronto",
+      "startDate": "2027-01-19 18:00",
+      "endDate": "2027-01-19 19:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics"
+        "Crafts & Hobbies",
+        "Culture, Arts & Entertainment",
+        "Games & Sports"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6b04930b8b254c003adb6dce",
-      "phone": "(416) 396-8969",
-      "isRecurring": false,
-      "locationId": "MAL"
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6ac92b0ee06996003a827e90",
+      "phone": "(416) 394-5270",
+      "isRecurring": true,
+      "locationId": "EA"
     },
     {
       "id": "tpl_6b1b3d496c2ff6003a14314e",
@@ -29601,31 +29547,29 @@
       "locationId": "MP"
     },
     {
-      "id": "tpl_6a9311651c197d11325bb341",
+      "id": "tpl_6aeb5db10b801373af9219a1",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Now on Tuesdays, 4-5 pm. Drop in, until capacity. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
-      "location": "Barbara Frum",
-      "address": "20 Covington Road, Toronto",
-      "startDate": "2027-02-02 16:00",
-      "endDate": "2027-02-02 17:00",
+      "title": "LEGO Club",
+      "description": "Join us after school on Thursdays for LEGO Club. Build, create and use your imagination. For children ages 4-12 with their parent and/or caregiver. Drop-in, but space is limited.",
+      "location": "Swansea Memorial",
+      "address": "95 Lavinia Avenue, Toronto",
+      "startDate": "2027-01-28 15:30",
+      "endDate": "2027-01-28 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
+        "Games & Sports",
         "Science & Engineering"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a9311651c197d11325bb341",
-      "phone": "(416) 395-5440",
+      "url": "https://tpl.bibliocommons.com/events/6aeb5db10b801373af9219a1",
+      "phone": "(416) 393-7695",
       "isRecurring": true,
-      "locationId": "BF"
+      "locationId": "SW"
     },
     {
       "id": "tpl_6a848f4e2f41840bbfc2ebe3",
@@ -30862,29 +30806,28 @@
       "locationId": "MCG"
     },
     {
-      "id": "tpl_6b183ace46eae020a0a2ecc2",
+      "id": "tpl_6b1f063997aca742b62c24b9",
       "source": "tpl",
-      "title": "Builders Club",
-      "description": "Do you like to build with&nbsp;LEGO, DUPLO, Feltro, Magnetic Tiles, Plus-Plus, & Snap Circuits?&nbsp; Join us every Saturday morning for some fun building challenges! Puzzles &&nbsp;games provided, too. All children welcome with their caregivers. Drop-in, no registration required.&nbsp;",
-      "location": "High Park",
-      "address": "228 Roncesvalles Avenue, Toronto",
-      "startDate": "2027-02-13 10:00",
-      "endDate": "2027-02-13 11:30",
+      "title": "Tinker Lab",
+      "description": "Big ideas start with a little tinkering! Kids ages 6–12 are invited to build, design and get creative with exciting hands-on activities.&nbsp; Explore Snap Circuits, KEVA Planks, LEGO challenges and more!",
+      "location": "Amesbury Park",
+      "address": "1565 Lawrence Avenue West, Toronto",
+      "startDate": "2027-02-07 14:00",
+      "endDate": "2027-02-07 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Crafts & Hobbies",
         "Science & Engineering"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b183ace46eae020a0a2ecc2",
-      "phone": "(416) 393-7671",
+      "url": "https://tpl.bibliocommons.com/events/6b1f063997aca742b62c24b9",
+      "phone": "(416) 395-5420",
       "isRecurring": true,
-      "locationId": "HP"
+      "locationId": "AP"
     },
     {
       "id": "tpl_6b0054e292dc1500457c7e91",
@@ -32121,30 +32064,28 @@
       "locationId": "WS"
     },
     {
-      "id": "tpl_6b18652ff73c4c0284f5deb0",
+      "id": "tpl_6abbfb71ebad22004541cbfa",
       "source": "tpl",
-      "title": "Bloor/Gladstone Kids Club",
-      "description": "Looking for something to do after school? Come out to our Bloor/Gladstone Kids Club every Thursday and learn new things, make stuff, meet other kids, and have fun! For ages 6-12. Drop in. No registration required.",
-      "location": "Bloor/Gladstone",
-      "address": "1101 Bloor Street West, Toronto",
-      "startDate": "2027-02-25 16:00",
-      "endDate": "2027-02-25 17:00",
+      "title": "Saturday Chess Club",
+      "description": "Join us on the 2nd floor every Saturday for a few games of chess in a welcoming environment. All ages and all levels are welcome.&nbsp;Children must be accompanied by a parent or guardian to participate. Any unsupervised individuals under 18 will not be able to participate in the program. This is a drop-in program. Please note: There is no chess club on Sat Dec 12. The library is closed on Sat Dec 26.",
+      "location": "Gerrard/Ashdale",
+      "address": "1432 Gerrard Street East, Toronto",
+      "startDate": "2027-02-20 13:00",
+      "endDate": "2027-02-20 16:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Science & Engineering"
+        "Games & Sports"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b18652ff73c4c0284f5deb0",
-      "phone": "(416) 393-7674",
+      "url": "https://tpl.bibliocommons.com/events/6abbfb71ebad22004541cbfa",
+      "phone": "(416) 393-7717",
       "isRecurring": true,
-      "locationId": "BL"
+      "locationId": "GE"
     },
     {
       "id": "tpl_6a919fe85e6fc10d0550622f",
@@ -33392,31 +33333,29 @@
       "locationId": "MP"
     },
     {
-      "id": "tpl_6b184f466aa6bd003a338876",
+      "id": "tpl_6aeb5db10b801373af9219a6",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages [ 6-12.] For registration.&nbsp;",
-      "location": "Mount Pleasant",
-      "address": "599 Mt. Pleasant Road, Toronto",
-      "startDate": "2027-03-11 15:00",
-      "endDate": "2027-03-11 16:00",
+      "title": "LEGO Club",
+      "description": "Join us after school on Thursdays for LEGO Club. Build, create and use your imagination. For children ages 4-12 with their parent and/or caregiver. Drop-in, but space is limited.",
+      "location": "Swansea Memorial",
+      "address": "95 Lavinia Avenue, Toronto",
+      "startDate": "2027-03-04 15:30",
+      "endDate": "2027-03-04 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
+        "Games & Sports",
         "Science & Engineering"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6b184f466aa6bd003a338876",
-      "phone": "(416) 393-7737",
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6aeb5db10b801373af9219a6",
+      "phone": "(416) 393-7695",
       "isRecurring": true,
-      "locationId": "MP"
+      "locationId": "SW"
     },
     {
       "id": "tpl_6aeb5db10b801373af9219a7",
@@ -34641,14 +34580,14 @@
       "locationId": "RN"
     },
     {
-      "id": "tpl_6a8352abaafa6100295d37da",
+      "id": "tpl_6b19881ca84e8629f79816d1",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages [ 6-12]. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Information Collection Notice: The personal information on this form is collected by the Toronto Public Library under the Public Libraries Act, sections 20(a), 20(c), and 20(d). The infor",
-      "location": "Goldhawk Park",
-      "address": "295 Alton Towers Circle, Toronto",
-      "startDate": "2027-03-31 15:30",
-      "endDate": "2027-03-31 17:00",
+      "title": "S.T.E.M SUNDAYS",
+      "description": "Come in and have fun exploring various building materials and technologies.",
+      "location": "Highland Creek",
+      "address": "3550 Ellesmere Road, Toronto",
+      "startDate": "2027-03-21 14:00",
+      "endDate": "2027-03-21 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
@@ -34656,16 +34595,15 @@
       "categories": [
         "Coding & Robotics",
         "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
         "Science & Engineering"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6a8352abaafa6100295d37da",
-      "phone": "(416) 396-8964",
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6b19881ca84e8629f79816d1",
+      "phone": "(416) 396-8876",
       "isRecurring": true,
-      "locationId": "GHP"
+      "locationId": "HC"
     },
     {
       "id": "tpl_6ae4cc3629c3d600333396d3",
@@ -35934,29 +35872,31 @@
       "locationId": "RI"
     },
     {
-      "id": "tpl_6b1c2e6cd1d542002ccd1b44",
+      "id": "tpl_6a919fe85e6fc10d05506234",
       "source": "tpl",
-      "title": "STEM Sundays",
-      "description": "STEM stands for Science, Technology, Engineering and Math. Explore a different STEM-themed activity every Sunday the library is open. This is a drop-in program. No registration required. January: Snap Circuits February: Dash & Dot March: Lego April: Sphero May: Snap Circuits June: Dash & Dot July: Lego August: Sphero September: Snap Circuits October: Dash & Dot November: Lego December: Sphero",
-      "location": "McGregor Park",
-      "address": "2219 Lawrence Avenue East, Toronto",
-      "startDate": "2027-04-18 14:00",
-      "endDate": "2027-04-18 15:00",
+      "title": "After School Club",
+      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages [ 6-12.] Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
+      "location": "Malvern",
+      "address": "30 Sewells Road, Toronto",
+      "startDate": "2027-04-08 16:00",
+      "endDate": "2027-04-08 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
         "Coding & Robotics",
+        "Crafts & Hobbies",
+        "Culture, Arts & Entertainment",
         "Science & Engineering"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b1c2e6cd1d542002ccd1b44",
-      "phone": "(416) 396-8935",
+      "url": "https://tpl.bibliocommons.com/events/6a919fe85e6fc10d05506234",
+      "phone": "(416) 396-8969",
       "isRecurring": true,
-      "locationId": "MCG"
+      "locationId": "MAL"
     },
     {
       "id": "tpl_6b1f063997aca742b62c24c2",
@@ -37222,30 +37162,29 @@
       "locationId": "HC"
     },
     {
-      "id": "tpl_6ae3645bf4d1423e2ce4e9d3",
+      "id": "tpl_6a90c28caafa6100295fad45",
       "source": "tpl",
       "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Wednesday, December 2, 2026: Creative Writing with Melanie Florence Wednesday,&nbsp;December 9, 2026: Perler Beads Wednesday, December 16, 2026: LEGO Challenge Registration is required. Info",
-      "location": "Parkdale",
-      "address": "1303 Queen Street West, Toronto",
-      "startDate": "2027-05-05 16:00",
-      "endDate": "2027-05-05 17:00",
+      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Program supplies are all provided. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors.&nbsp; Please check back each month to see what fun programs we'll be running! Accessibility Live or automated closed captioning, sign language interpretati",
+      "location": "York Woods",
+      "address": "1785 Finch Avenue West, Toronto",
+      "startDate": "2027-04-26 16:00",
+      "endDate": "2027-04-26 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Culture, Arts & Entertainment",
-        "Writing Groups"
+        "Crafts & Hobbies",
+        "Science & Engineering"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6ae3645bf4d1423e2ce4e9d3",
-      "phone": "(416) 393-7686",
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6a90c28caafa6100295fad45",
+      "phone": "(416) 395-5980",
       "isRecurring": true,
-      "locationId": "PK"
+      "locationId": "YW"
     },
     {
       "id": "tpl_6b106b658e7619004a540062",
@@ -38512,29 +38451,29 @@
       "locationId": "HIL"
     },
     {
-      "id": "tpl_6aeb5db10b801373af9219b1",
+      "id": "tpl_6b143a06a2cc91003a543b49",
       "source": "tpl",
-      "title": "LEGO Club",
-      "description": "Join us after school on Thursdays for LEGO Club. Build, create and use your imagination. For children ages 4-12 with their parent and/or caregiver. Drop-in, but space is limited.",
-      "location": "Swansea Memorial",
-      "address": "95 Lavinia Avenue, Toronto",
-      "startDate": "2027-05-27 15:30",
-      "endDate": "2027-05-27 17:00",
+      "title": "Creative Circle",
+      "description": "Drop by to make new friends, colour, play with Lego, games, puzzles and more! Drop In. No Registration Required",
+      "location": "Armour Heights",
+      "address": "2140 Avenue Road, Toronto",
+      "startDate": "2027-05-16 14:00",
+      "endDate": "2027-05-16 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Games & Sports",
-        "Science & Engineering"
+        "Crafts & Hobbies",
+        "Culture, Arts & Entertainment"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6aeb5db10b801373af9219b1",
-      "phone": "(416) 393-7695",
+      "url": "https://tpl.bibliocommons.com/events/6b143a06a2cc91003a543b49",
+      "phone": "(416) 395-5430",
       "isRecurring": true,
-      "locationId": "SW"
+      "locationId": "AH"
     },
     {
       "id": "tpl_6b0dd2e8821b6e002c0d4158",
@@ -39799,31 +39738,29 @@
       "locationId": "HIL"
     },
     {
-      "id": "tpl_6a7b5e291401fd00606c039c",
+      "id": "tpl_6b143a06a2cc91003a543b4b",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Drop in, no registration required. *Insect Lab will be rescheduled at a later date. The After School Club will be open on Monday, November 16 from 4-5 pm.",
-      "location": "Highland Creek",
-      "address": "3550 Ellesmere Road, Toronto",
-      "startDate": "2027-06-14 16:00",
-      "endDate": "2027-06-14 17:00",
+      "title": "Creative Circle",
+      "description": "Drop by to make new friends, colour, play with Lego, games, puzzles and more! Drop In. No Registration Required",
+      "location": "Armour Heights",
+      "address": "2140 Avenue Road, Toronto",
+      "startDate": "2027-06-06 14:00",
+      "endDate": "2027-06-06 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
         "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Science & Engineering"
+        "Culture, Arts & Entertainment"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a7b5e291401fd00606c039c",
-      "phone": "(416) 396-8876",
+      "url": "https://tpl.bibliocommons.com/events/6b143a06a2cc91003a543b4b",
+      "phone": "(416) 395-5430",
       "isRecurring": true,
-      "locationId": "HC"
+      "locationId": "AH"
     },
     {
       "id": "tpl_6a90c28caafa6100295fad4c",
@@ -41098,14 +41035,14 @@
       "locationId": "HIL"
     },
     {
-      "id": "tpl_6acfc46711bbf300684c06f6",
+      "id": "tpl_6a920995392e9c02993ce4be",
       "source": "tpl",
-      "title": "STEAM Lab",
-      "description": "Join us for our weekly STEAM Lab (Ages 6-12) , where kids can explore science, technology, engineering, art, and math through fun, hands-on activities. From building simple robots and experimenting with Snap Circuits to creative design challenges and more, there’s always something new to discover. Activities change each week, so there’s always something new to explore!",
-      "location": "Hillcrest",
-      "address": "5801 Leslie Street, Toronto",
-      "startDate": "2027-08-15 14:00",
-      "endDate": "2027-08-15 15:00",
+      "title": "After School Club",
+      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Drop-in. No registration required.",
+      "location": "North York Central Library",
+      "address": "5120 Yonge Street, Toronto",
+      "startDate": "2027-06-24 16:00",
+      "endDate": "2027-06-24 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
@@ -41113,16 +41050,16 @@
       "categories": [
         "Coding & Robotics",
         "Crafts & Hobbies",
-        "Games & Sports",
+        "Culture, Arts & Entertainment",
         "Science & Engineering"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6acfc46711bbf300684c06f6",
-      "phone": "(416) 395-5830",
+      "url": "https://tpl.bibliocommons.com/events/6a920995392e9c02993ce4be",
+      "phone": "(416) 395-5630",
       "isRecurring": true,
-      "locationId": "HIL"
+      "locationId": "CL"
     },
     {
       "id": "tpl_6b185a9bd1d542002ccc6008",
@@ -42366,6 +42303,30 @@
       "phone": "(416) 396-8935",
       "isRecurring": true,
       "locationId": "MCG"
+    },
+    {
+      "id": "tpl_6ae211f1901b02002cc5b370",
+      "source": "tpl",
+      "title": "STEM Sundays",
+      "description": "Explore different STEM-themed activities.&nbsp;Drop-in, no registration required. Space is limited. Access and use of equipment will be on a first come, first serve basis. Suitable for ages 6-12.",
+      "location": "Goldhawk Park",
+      "address": "295 Alton Towers Circle, Toronto",
+      "startDate": "2027-11-07 13:00",
+      "endDate": "2027-11-07 14:00",
+      "isFree": true,
+      "fee": "Free",
+      "ageGroup": "6-12",
+      "ages": "Ages 6-12",
+      "categories": [
+        "Coding & Robotics"
+      ],
+      "isDropIn": true,
+      "isFull": false,
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6ae211f1901b02002cc5b370",
+      "phone": "(416) 396-8964",
+      "isRecurring": true,
+      "locationId": "GHP"
     },
     {
       "id": "tpl_6a89c44b29a7dd0d6745c19b",
