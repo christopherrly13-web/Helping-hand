@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T23:50:25.702Z",
+  "lastUpdated": "2026-12-20T04:11:23.182Z",
   "totalEvents": 2326,
   "source": "Toronto Public Library",
   "events": [
@@ -25177,7 +25177,7 @@
         "Coding & Robotics"
       ],
       "isDropIn": false,
-      "isFull": true,
+      "isFull": false,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6ac9157011bbf300684b753a",
       "phone": "(416) 396-8969",
