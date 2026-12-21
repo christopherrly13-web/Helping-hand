@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T04:42:48.764Z",
+  "lastUpdated": "2026-12-21T14:36:25.772Z",
   "totalEvents": 2304,
   "source": "Toronto Public Library",
   "events": [
@@ -2332,7 +2332,7 @@
         "Crafts & Hobbies"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6afcec50d7e98e002c538bfa",
       "phone": "(416) 394-5270",
@@ -25141,7 +25141,7 @@
         "Science & Engineering"
       ],
       "isDropIn": false,
-      "isFull": true,
+      "isFull": false,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b0d8a6cc3c08a0033686f17",
       "phone": "(416) 394-1008",
@@ -25799,7 +25799,7 @@
         "Science & Engineering"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6aff49bbe5605400508d3a8d",
       "phone": "(416) 393-7783",
@@ -26794,7 +26794,7 @@
         "Crafts & Hobbies"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6afcec50d7e98e002c538bfa",
       "phone": "(416) 394-5270",
@@ -27109,7 +27109,7 @@
         "Coding & Robotics"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b14414f92adca12d1831c6d",
       "phone": "(416) 394-1000",
