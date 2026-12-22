@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T05:58:53.684Z",
+  "lastUpdated": "2026-12-22T13:51:39.821Z",
   "totalEvents": 2382,
   "source": "Toronto Public Library",
   "events": [
@@ -28614,7 +28614,7 @@
         "Science & Engineering"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b1b3ce87e8dd0230b8ed2d6",
       "phone": "(416) 395-5460",
