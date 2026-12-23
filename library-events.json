@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T01:08:48.734Z",
-  "totalEvents": 2418,
+  "lastUpdated": "2026-12-23T09:42:08.834Z",
+  "totalEvents": 2417,
   "source": "Toronto Public Library",
   "events": [
     {
@@ -24403,7 +24403,7 @@
         "Coding & Robotics"
       ],
       "isDropIn": false,
-      "isFull": true,
+      "isFull": false,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6aeb6426035faf0033e154d9",
       "phone": "(416) 396-8876",
@@ -49279,30 +49279,6 @@
       "locationId": "FO"
     },
     {
-      "id": "tpl_6af7421204009d003388441a",
-      "source": "tpl",
-      "title": "Film Screening: The Booksellers",
-      "description": "A documentary exploration of the rare book trade featuring interviews with an eclectic group of New York dealers and collectors. &nbsp; They share their stories of finding their passion, discuss&nbsp;the history of the trade, and the historical and social significance of book collections. The film includes a discussion of what the future may look like as technologies change&nbsp;and a new generation discovers this centuries-old calling. A warm film for book lovers set to great jazz!",
-      "location": "Toronto Reference Library",
-      "address": "789 Yonge Street, Toronto",
-      "startDate": "2026-12-22 18:30",
-      "endDate": "2026-12-22 20:15",
-      "isFree": true,
-      "fee": "Free",
-      "ageGroup": "13-17",
-      "ages": "Ages 13-17",
-      "categories": [
-        "Culture, Arts & Entertainment"
-      ],
-      "isDropIn": true,
-      "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6af7421204009d003388441a",
-      "phone": "(416) 393-7175",
-      "isRecurring": false,
-      "locationId": "TRL"
-    },
-    {
       "id": "tpl_6b10c386c3c08a0033691c45",
       "source": "tpl",
       "title": "Mahjong Adult Social ",
@@ -50413,28 +50389,28 @@
       "locationId": "CL"
     },
     {
-      "id": "tpl_6b20292912cb5700450ea468",
+      "id": "tpl_6b0091c4e4f7a1002c09478a",
       "source": "tpl",
-      "title": "Chess Club",
-      "description": "Drop in for a casual game of chess in a welcoming environment! Improve your chess skills or learn how to play.&nbsp; Chess sets will be provided. If you feel comfortable bringing your own set, you are welcome to do so. All are welcome! Children under 12 must be accompanied by an adult&nbsp;guardian.&nbsp;&nbsp; Facilitated by the University of Toronto Scarborough Chess Club. Note :&nbsp;No Chess Club on Sat Dec 26.",
-      "location": "Morningside",
-      "address": "4279 Lawrence Avenue East, Toronto",
-      "startDate": "2027-01-02 14:00",
-      "endDate": "2027-01-02 15:30",
+      "title": "Youth Hub: Origami Stars",
+      "description": "Lets get crafty in the hub with origami stars! Join us for a relaxing evening of paper folding to create a beautiful star! This program is part of Youth Hub service. Youth Hubs are a welcoming place for teens after school and in the summer, where helpful staff are always available.&nbsp;Free, nutritious snacks are offered daily.&nbsp;Drop by a branch with a Youth Hub or call the branch to find out more.",
+      "location": "Albert Campbell",
+      "address": "496 Birchmount Road, Toronto",
+      "startDate": "2026-12-28 16:00",
+      "endDate": "2026-12-28 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "13-17",
       "ages": "Ages 13-17",
       "categories": [
-        "Games & Sports"
+        "Crafts & Hobbies"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b20292912cb5700450ea468",
-      "phone": "(416) 396-8881",
-      "isRecurring": true,
-      "locationId": "MS"
+      "url": "https://tpl.bibliocommons.com/events/6b0091c4e4f7a1002c09478a",
+      "phone": "(416) 396-8890",
+      "isRecurring": false,
+      "locationId": "ACD"
     },
     {
       "id": "tpl_6b2ad7aca2cc91003a58530d",
@@ -51084,7 +51060,7 @@
         "Fabrication Studio​"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b2ae81e15b7b8713db655e1",
       "phone": "(416) 395-5654",
@@ -51623,14 +51599,14 @@
       "locationId": "FO"
     },
     {
-      "id": "tpl_6b1b291ac6bedf2beeeea4e5",
+      "id": "tpl_6b04aa3cd164f314d93dc595",
       "source": "tpl",
-      "title": "3D Print Painting Drop-In",
-      "description": "Paint and take home a 3D printed&nbsp;model using acrylic paints! These models were made on one of Toronto Public Library's 3D Printers! Information Collection Notice: The personal information on this form is collected by the Toronto Public Library under the Public Libraries Act, sections 20(a), 20(c), and 20(d). The information will only be used for event and program registration, delivery and evaluation. Questions about how the library handles your information can be directed to Answerline sta",
-      "location": "Evelyn Gregory",
-      "address": "120 Trowell Avenue, Toronto",
-      "startDate": "2027-01-08 15:30",
-      "endDate": "2027-01-08 16:30",
+      "title": "Youth Hub: Shrinky-Dink Keychains",
+      "description": "Need a new keychain for the new year? Youth Hub will supply the special paper for you to make a custom keychain! This program is part of Youth Hub service. Youth Hubs are a welcoming place for teens after school and in the summer, where helpful staff are always available.&nbsp;Free, nutritious snacks are offered daily.&nbsp;Drop by a branch with a Youth Hub or call the branch to find out more.",
+      "location": "York Woods",
+      "address": "1785 Finch Avenue West, Toronto",
+      "startDate": "2027-01-06 15:30",
+      "endDate": "2027-01-06 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "13-17",
@@ -51638,13 +51614,13 @@
       "categories": [
         "Crafts & Hobbies"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b1b291ac6bedf2beeeea4e5",
-      "phone": "(416) 394-1006",
+      "url": "https://tpl.bibliocommons.com/events/6b04aa3cd164f314d93dc595",
+      "phone": "(416) 395-5980",
       "isRecurring": false,
-      "locationId": "EG"
+      "locationId": "YW"
     },
     {
       "id": "tpl_6b241a7fd26dea5bb512069f",
@@ -52828,14 +52804,14 @@
       "locationId": "MAL"
     },
     {
-      "id": "tpl_6b298b1fbc2a23003358cc40",
+      "id": "tpl_6b2581e14f94b82ff052f8a8",
       "source": "tpl",
-      "title": "Youth Hub: Thursday Crafts",
-      "description": "Drop by Fairview's Youth Hub for various fun and unique crafts every Thursday! Thursday, January 7: Vision Boards Thursday, January 14: Charm Bracelets Thursday, January 21: Perler Bead Keychains Thursday, January 28: Mini Library Figurines No registration is required. Drop-in only. This program is part of Youth Hub service. Youth Hubs are a welcoming place for teens after school and in the summer, where helpful staff are always available.&nbsp;Free, nutritious snacks are offered daily.&nbsp;Dro",
-      "location": "Fairview",
-      "address": "35 Fairview Mall Drive, Toronto",
-      "startDate": "2027-01-14 16:00",
-      "endDate": "2027-01-14 18:00",
+      "title": "Youth Hub: Sticker Scenes",
+      "description": "Use stickers to complete some&nbsp;fun little scenes! This program is part of Youth Hub service. Youth Hubs are a welcoming place for teens after school and in the summer, where helpful staff are always available.&nbsp;Free, nutritious snacks are offered daily.&nbsp;Drop by a branch with a Youth Hub or call the branch to find out more.",
+      "location": "North York Central Library",
+      "address": "5120 Yonge Street, Toronto",
+      "startDate": "2027-01-12 16:00",
+      "endDate": "2027-01-12 18:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "13-17",
@@ -52846,10 +52822,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b298b1fbc2a23003358cc40",
-      "phone": "(416) 395-5750",
-      "isRecurring": true,
-      "locationId": "FV"
+      "url": "https://tpl.bibliocommons.com/events/6b2581e14f94b82ff052f8a8",
+      "phone": "(416) 395-5535",
+      "isRecurring": false,
+      "locationId": "CL"
     },
     {
       "id": "tpl_6b2af34b7825e56fabbf2698",
@@ -54031,28 +54007,28 @@
       "locationId": "FP"
     },
     {
-      "id": "tpl_6b242d3fc3c08a00336cc139",
+      "id": "tpl_6b09bfee7716d90049f09831",
       "source": "tpl",
-      "title": " Dunlap Astronomer Meet and Greet",
-      "description": "Connect with professional astronomers across various specialties. Learn about astronomy, career paths, and opportunities with an astronomy degree inside and outside academia. The session starts with brief introductions, followed by open mingling and networking. Drop-in.",
-      "location": "Wychwood",
-      "address": "1431 Bathurst Street, Toronto",
-      "startDate": "2027-01-20 18:00",
-      "endDate": "2027-01-20 19:30",
+      "title": "Youth Hub: Air Dry Clay Part 1",
+      "description": "Interested in clay art and sculpting? Drop by the Hub to bring your vision to life using air dry clay. Come back on Friday January 22 to paint and varnish your piece to create a long lasting piece of art.&nbsp; All materials provided.&nbsp;Drop in, no registration required.&nbsp; This program is part of Youth Hub service. Youth Hubs are a welcoming place for teens after school and in the summer, where helpful staff are always available.&nbsp;Free, nutritious snacks are offered daily.&nbsp;Drop b",
+      "location": "S. Walter Stewart",
+      "address": "170 Memorial Park Avenue, Toronto",
+      "startDate": "2027-01-18 16:00",
+      "endDate": "2027-01-18 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "13-17",
       "ages": "Ages 13-17",
       "categories": [
-        "Science & Engineering"
+        "Crafts & Hobbies"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b242d3fc3c08a00336cc139",
-      "phone": "(416) 393-7683",
+      "url": "https://tpl.bibliocommons.com/events/6b09bfee7716d90049f09831",
+      "phone": "(416) 396-3975",
       "isRecurring": false,
-      "locationId": "WY"
+      "locationId": "SWS"
     },
     {
       "id": "tpl_6b2aa68f3c44772f5f5806f6",
@@ -55237,28 +55213,28 @@
       "locationId": "NT"
     },
     {
-      "id": "tpl_6b199139c8ad462b0d4ff96f",
+      "id": "tpl_6b22eb9f89c5d52f8360b81b",
       "source": "tpl",
-      "title": "Youth Hub: Paint Night",
-      "description": "Teens are welcome to join the youth hub for a drop-in paint session. We provide the materials; you bring the enthusiasm. Painting is a fun, relaxing hobby that is easy to do and allows for creative expression. Paint a canvas to take home or gift to a friend. This program is part of Youth Hub service. Youth Hubs are a welcoming place for teens after school and in the summer, where helpful staff are always available.&nbsp;Free, nutritious snacks are offered daily.&nbsp;Drop by a branch with a Yout",
-      "location": "Albert Campbell",
-      "address": "496 Birchmount Road, Toronto",
-      "startDate": "2027-01-27 15:45",
-      "endDate": "2027-01-27 18:00",
+      "title": "Let's Play Board Games! ",
+      "description": "Join us for some tech-free tabletop time on your Sunday afternoon. We've got lots of board games &&nbsp;puzzles for you to play &&nbsp;enjoy! Everyone is welcome. Drop in, no registration required.",
+      "location": "High Park",
+      "address": "228 Roncesvalles Avenue, Toronto",
+      "startDate": "2027-01-24 14:00",
+      "endDate": "2027-01-24 16:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "13-17",
       "ages": "Ages 13-17",
       "categories": [
-        "Crafts & Hobbies"
+        "Games & Sports"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b199139c8ad462b0d4ff96f",
-      "phone": "(416) 396-8890",
-      "isRecurring": false,
-      "locationId": "ACD"
+      "url": "https://tpl.bibliocommons.com/events/6b22eb9f89c5d52f8360b81b",
+      "phone": "(416) 393-7671",
+      "isRecurring": true,
+      "locationId": "HP"
     },
     {
       "id": "tpl_6b00c159c58b38184c083b99",
@@ -56444,29 +56420,28 @@
       "locationId": "MS"
     },
     {
-      "id": "tpl_6b1ad966bc2a230033564084",
+      "id": "tpl_6b05eff6b2246f003335fcc0",
       "source": "tpl",
-      "title": "Chess Club",
-      "description": "Drop in for a casual game of chess in a welcoming environment. Improve your chess skills or learn how to play. Sets are provided. All ages. Drop-in.",
-      "location": "Richview",
-      "address": "1806 Islington Avenue, Toronto",
-      "startDate": "2027-02-11 16:00",
-      "endDate": "2027-02-11 17:00",
+      "title": "Sunday Social Art Hub",
+      "description": "Create your masterpiece using acrylic paint.&nbsp; Learn how to make zentagles or enjoy colouring.",
+      "location": "New Toronto",
+      "address": "110 Eleventh Street, Toronto",
+      "startDate": "2027-01-31 14:00",
+      "endDate": "2027-01-31 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "13-17",
       "ages": "Ages 13-17",
       "categories": [
-        "Crafts & Hobbies",
-        "Games & Sports"
+        "Crafts & Hobbies"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b1ad966bc2a230033564084",
-      "phone": "(416) 394-5120",
+      "url": "https://tpl.bibliocommons.com/events/6b05eff6b2246f003335fcc0",
+      "phone": "(416) 394-5350",
       "isRecurring": true,
-      "locationId": "RI"
+      "locationId": "NT"
     },
     {
       "id": "tpl_6b1c390b87ef20256806a045",
@@ -57654,28 +57629,28 @@
       "locationId": "WY"
     },
     {
-      "id": "tpl_6b07018d89591f003acca522",
+      "id": "tpl_6b205b6d4f94b82ff051efdc",
       "source": "tpl",
-      "title": "LivingWorks safeTALK",
-      "description": "LivingWorks safeTALK is a half-day workshop that prepares participants to recognize when someone might be having thoughts of suicide and how to connect them to life-saving support. Learn practical skills to&nbsp;help someone keep safe and guide them toward further help.&nbsp; Who should attend? Individuals aged 15 and up People who want to support suicide safety in their community No previous training or experience is required.&nbsp;All participants will receive a LivingWorks safeTALK certificat",
-      "location": "Parliament Street",
-      "address": "269 Gerrard Street East, Toronto",
-      "startDate": "2027-03-12 13:00",
-      "endDate": "2027-03-12 17:00",
+      "title": "Youth Hub: Button-Making",
+      "description": "Have you ever wanted to learn how to make your own buttons? If so, drop in, take a moment and learn to use our button-maker! This program is part of Youth Hub service. Youth Hubs are a welcoming place for teens after school and in the summer, where helpful staff are always available.&nbsp;Free, nutritious snacks are offered daily.&nbsp;Drop by a branch with a Youth Hub or call the branch to find out more. Information Collection Notice: The personal information on this form is collected by the To",
+      "location": "Malvern",
+      "address": "30 Sewells Road, Toronto",
+      "startDate": "2027-02-25 16:00",
+      "endDate": "2027-02-25 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "13-17",
       "ages": "Ages 13-17",
       "categories": [
-        "Personal Development"
+        "Crafts & Hobbies"
       ],
       "isDropIn": false,
       "isFull": false,
       "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6b07018d89591f003acca522",
-      "phone": "(416) 393-7663",
+      "url": "https://tpl.bibliocommons.com/events/6b205b6d4f94b82ff051efdc",
+      "phone": "(416) 396-8969",
       "isRecurring": false,
-      "locationId": "PL"
+      "locationId": "MAL"
     },
     {
       "id": "tpl_6b29aa2c821b6e002c140bfb",
@@ -58869,28 +58844,28 @@
       "locationId": "HC"
     },
     {
-      "id": "tpl_6b106b658e7619004a540066",
+      "id": "tpl_6b1758ee6c2ff6003a137579",
       "source": "tpl",
-      "title": "Port Union Chess Club",
-      "description": "Looking for a fun after-school activity? Join our Youth Chess Program to learn new skills, play matches, and connect with others!&nbsp; This program is open to youth ages 7-17 years old. Facilitated by the University of Toronto Scarborough Chess Club. No registration required. Space is limited.",
-      "location": "Port Union",
-      "address": "5450 Lawrence Avenue East, Toronto",
-      "startDate": "2027-06-02 16:30",
-      "endDate": "2027-06-02 17:30",
+      "title": "Youth Drop-in",
+      "description": "Need a place to study, work on a project, or just hang out? Drop in to our teen space to use a laptop, get help when you need it, or access basic school and craft supplies. Whether you’re tackling homework, working on a project, or just looking for a place to focus, we’ve got you covered!",
+      "location": "Hillcrest",
+      "address": "5801 Leslie Street, Toronto",
+      "startDate": "2027-04-07 16:00",
+      "endDate": "2027-04-07 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "13-17",
       "ages": "Ages 13-17",
       "categories": [
-        "Games & Sports"
+        "Civic & Community Engagement"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b106b658e7619004a540066",
-      "phone": "(416) 396-8885",
+      "url": "https://tpl.bibliocommons.com/events/6b1758ee6c2ff6003a137579",
+      "phone": "(416) 395-5830",
       "isRecurring": true,
-      "locationId": "PU"
+      "locationId": "HIL"
     },
     {
       "id": "tpl_6b2aa68f3c44772f5f58071c",
