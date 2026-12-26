@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:33:14.329Z",
+  "lastUpdated": "2026-12-26T17:30:36.897Z",
   "totalEvents": 2500,
   "source": "Toronto Public Library",
   "events": [
@@ -51752,7 +51752,7 @@
         "3D Printing"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b0defa5d1d542002cca5c6a",
       "phone": "(416) 396-8969",
@@ -53704,7 +53704,7 @@
         "3D Printing"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6aff64798b254c003ada8871",
       "phone": "(416) 396-8969",
@@ -53800,7 +53800,7 @@
         "Crafts & Hobbies"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6afddb99be8bbf00683be9fd",
       "phone": "(416) 393-7748",
