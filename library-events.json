@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T00:46:03.417Z",
+  "lastUpdated": "2026-12-28T10:59:39.713Z",
   "totalEvents": 2500,
   "source": "Toronto Public Library",
   "events": [
@@ -25334,7 +25334,7 @@
         "Nature & the Environment"
       ],
       "isDropIn": false,
-      "isFull": true,
+      "isFull": false,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6add08a429c3d60033323336",
       "phone": "(416) 393-7737",
@@ -49910,7 +49910,7 @@
         "Library Visits & Tours"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6ab5188d8cf597003f961b8d",
       "phone": "(416) 395-5577",
