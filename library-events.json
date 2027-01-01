@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:43:40.152Z",
+  "lastUpdated": "2027-01-01T21:38:51.111Z",
   "totalEvents": 2550,
   "source": "Toronto Public Library",
   "events": [
@@ -24276,31 +24276,6 @@
       "locationId": "FH"
     },
     {
-      "id": "tpl_6aea225e30b4d5b2f42ba80d",
-      "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. For children ages 6-12. Drop-in.&nbsp;",
-      "location": "Kennedy/Eglinton",
-      "address": "2380 Eglinton Avenue East, Toronto",
-      "startDate": "2027-01-01 15:30",
-      "endDate": "2027-01-01 16:30",
-      "isFree": true,
-      "fee": "Free",
-      "ageGroup": "6-12",
-      "ages": "Ages 6-12",
-      "categories": [
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment"
-      ],
-      "isDropIn": false,
-      "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6aea225e30b4d5b2f42ba80d",
-      "phone": "(416) 396-8924",
-      "isRecurring": true,
-      "locationId": "KE"
-    },
-    {
       "id": "tpl_6b2b0f004fc05a4fbf48b983",
       "source": "tpl",
       "title": "Game on! Board Game Playtime",
@@ -25404,28 +25379,28 @@
       "locationId": "RI"
     },
     {
-      "id": "tpl_6b25a758357d162f6abccb8e",
+      "id": "tpl_6b2064363c44772f5f561287",
       "source": "tpl",
-      "title": "Cotton Ball Polar Bears",
-      "description": "Let’s turn an ordinary toilet paper roll into an adorable Arctic friend!&nbsp; Using cotton balls and felt, kids will create their very own fluffy polar bear to take home.&nbsp; A craft that’s snow much fun!",
-      "location": "Danforth/Coxwell",
-      "address": "1675 Danforth Ave, Toronto",
-      "startDate": "2027-01-06 15:30",
-      "endDate": "2027-01-06 16:30",
+      "title": "Sunday Funday",
+      "description": "Join us for a fun afternoon of video games, board games, Lego and ping pong. Drop in, no registration required. Recommended for ages 6-12.",
+      "location": "Eatonville",
+      "address": "430 Burnhampthorpe Road, Toronto",
+      "startDate": "2027-01-03 14:30",
+      "endDate": "2027-01-03 15:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Crafts & Hobbies"
+        "Games & Sports"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6b25a758357d162f6abccb8e",
-      "phone": "(416) 393-7783",
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6b2064363c44772f5f561287",
+      "phone": "(416) 394-5270",
       "isRecurring": false,
-      "locationId": "DA"
+      "locationId": "EA"
     },
     {
       "id": "tpl_6b2d4b735730ef40f2995790",
@@ -26660,14 +26635,14 @@
       "locationId": "FO"
     },
     {
-      "id": "tpl_6b3669e6c03e63a798220cd4",
+      "id": "tpl_6b2989903c44772f5f57d6d3",
       "source": "tpl",
-      "title": "Sunday Perler Beads",
-      "description": "Create your own Perler bead art! Follow a template or create your own designs. You can even transform it into a keychain! Bring a friend or two and explore your creativity. Information Collection Notice: The personal information on this form is collected by the Toronto Public Library under the Public Libraries Act, sections 20(a), 20(c), and 20(d). The information will only be used for event and program registration, delivery, and evaluation. Questions about how the library handles your informat",
-      "location": "Thorncliffe",
-      "address": "48 Thorncliffe Park Drive, Toronto",
-      "startDate": "2027-01-10 14:00",
-      "endDate": "2027-01-10 15:00",
+      "title": "Craft-erday",
+      "description": "Join us for a day of fun and crafts. Partake in a new and engaging craft every Saturday from 9:30am - 4:30pm. Drop-in and self-serve. For pre-school and school-aged children and their caregivers.",
+      "location": "Jones",
+      "address": "118 Jones Avenue, Toronto",
+      "startDate": "2027-01-09 09:30",
+      "endDate": "2027-01-09 16:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
@@ -26678,10 +26653,10 @@
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b3669e6c03e63a798220cd4",
-      "phone": "(416) 396-3865",
+      "url": "https://tpl.bibliocommons.com/events/6b2989903c44772f5f57d6d3",
+      "phone": "(416) 393-7715",
       "isRecurring": true,
-      "locationId": "TH"
+      "locationId": "JO"
     },
     {
       "id": "tpl_6b3685ca5730ef40f29afee3",
@@ -27919,29 +27894,30 @@
       "locationId": "ACD"
     },
     {
-      "id": "tpl_6b11c2ad6c2ff6003a1269ef",
+      "id": "tpl_6ac92b0ee06996003a827e8f",
       "source": "tpl",
-      "title": "Paint and Chill Watercolour Workshop",
-      "description": "Registration required.&nbsp; Whether you’re completely new to watercolor or already in love with the softness and flow of the medium, this workshop is designed for all levels. No pressure, no perfect lines, just color, intuition, and joy. All materials and tools will be provided, so be ready to slow down, breathe, and let the water and pigment do their magic. For ages 6-12",
-      "location": "Malvern",
-      "address": "30 Sewells Road, Toronto",
-      "startDate": "2027-01-15 10:00",
-      "endDate": "2027-01-15 12:00",
+      "title": "Chess Club",
+      "description": "Drop-in for a friendly game of chess every Tuesday evening! All skill levels are welcome. Chess sets are provided.",
+      "location": "Eatonville",
+      "address": "430 Burnhampthorpe Road, Toronto",
+      "startDate": "2027-01-12 18:00",
+      "endDate": "2027-01-12 19:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
         "Crafts & Hobbies",
-        "Science & Engineering"
+        "Culture, Arts & Entertainment",
+        "Games & Sports"
       ],
-      "isDropIn": false,
-      "isFull": true,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6b11c2ad6c2ff6003a1269ef",
-      "phone": "(416) 396-8970",
-      "isRecurring": false,
-      "locationId": "MAL"
+      "isDropIn": true,
+      "isFull": false,
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6ac92b0ee06996003a827e8f",
+      "phone": "(416) 394-5270",
+      "isRecurring": true,
+      "locationId": "EA"
     },
     {
       "id": "tpl_6b2d471a357d162f6abe3da5",
@@ -29122,28 +29098,29 @@
       "locationId": "KE"
     },
     {
-      "id": "tpl_6b2d3d34357d162f6abe39ff",
+      "id": "tpl_6b1b2e7f9ee6633871603d71",
       "source": "tpl",
-      "title": "Sunday Play",
-      "description": "Drop by the library on Sundays for family play! Grade-school kids can enjoy chess and board games, while babies and toddlers explore early-literacy wooden puzzles and giant blocks.&nbsp; Drop-in. No registration required.",
-      "location": "North York Central Library",
-      "address": "5120 Yonge Street, Toronto",
-      "startDate": "2027-01-17 14:00",
-      "endDate": "2027-01-17 14:45",
+      "title": "Digital Painting for Kids",
+      "description": "In this workshop, kids will have an opportunity to create digital art using Photoshop and WACOM tablet and pen. For ages 9-12 Registration Required.&nbsp; This program takes place during Digital Inclusion Week 2026 Information Collection Notice: The personal information on this form is collected by the Toronto Public Library under the Public Libraries Act, sections 20(a), 20(c), and 20(d). The information will only be used for event and program registration, delivery and evaluation. Questions ab",
+      "location": "Evelyn Gregory",
+      "address": "120 Trowell Avenue, Toronto",
+      "startDate": "2027-01-15 15:30",
+      "endDate": "2027-01-15 16:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Games & Sports"
+        "Audio & Visual",
+        "Crafts & Hobbies"
       ],
-      "isDropIn": true,
+      "isDropIn": false,
       "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b2d3d34357d162f6abe39ff",
-      "phone": "(416) 395-5630",
-      "isRecurring": true,
-      "locationId": "CL"
+      "registrationRequired": true,
+      "url": "https://tpl.bibliocommons.com/events/6b1b2e7f9ee6633871603d71",
+      "phone": "(416) 394-1006",
+      "isRecurring": false,
+      "locationId": "EG"
     },
     {
       "id": "tpl_6b2d49e77825e56fabbf5fd8",
@@ -30374,14 +30351,14 @@
       "locationId": "AG"
     },
     {
-      "id": "tpl_6a920995392e9c02993ce4a9",
+      "id": "tpl_6a88a6614cb69d003e2261ef",
       "source": "tpl",
       "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Drop-in. No registration required.",
-      "location": "North York Central Library",
-      "address": "5120 Yonge Street, Toronto",
-      "startDate": "2027-01-21 16:00",
-      "endDate": "2027-01-21 17:00",
+      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants 10mins before the program starts. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
+      "location": "S. Walter Stewart",
+      "address": "170 Memorial Park Avenue, Toronto",
+      "startDate": "2027-01-19 16:00",
+      "endDate": "2027-01-19 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
@@ -30392,13 +30369,13 @@
         "Culture, Arts & Entertainment",
         "Science & Engineering"
       ],
-      "isDropIn": true,
+      "isDropIn": false,
       "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a920995392e9c02993ce4a9",
-      "phone": "(416) 395-5630",
+      "registrationRequired": true,
+      "url": "https://tpl.bibliocommons.com/events/6a88a6614cb69d003e2261ef",
+      "phone": "(416) 396-3854",
       "isRecurring": true,
-      "locationId": "CL"
+      "locationId": "SWS"
     },
     {
       "id": "tpl_6a90a02760ccaf01c0218142",
@@ -31611,31 +31588,28 @@
       "locationId": "PL"
     },
     {
-      "id": "tpl_6a84927e4c610f00389536ec",
+      "id": "tpl_6b24474a3c44772f5f56ee20",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids, and have fun!&nbsp; Drop-in. For ages 6-12. Note: Snacks are offered during the After School Club for participants.&nbsp;Food may contain or have come into contact with common allergens. Ingredient lists will be available. Snacks are generously supported, in part by donors.&nbsp; Please note that this is a drop-in program, but space is limited.&nbsp;",
-      "location": "Ethennonnhawahstihnen'",
-      "address": "100 Ethennonnhawahstihnen' Lane, Toronto",
-      "startDate": "2027-01-25 15:30",
-      "endDate": "2027-01-25 16:30",
+      "title": "Builders' Club",
+      "description": "Build, create and use your imagination! Join us every Saturday to play with Lego, Keva Planks, Feltro and more. For children 6-12 and their caregivers. No registration is required. Drop-in only. This program takes place in the Children's Department.",
+      "location": "St. James Town",
+      "address": "495 Sherbourne Street, Toronto",
+      "startDate": "2027-01-23 14:00",
+      "endDate": "2027-01-23 16:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Science & Engineering"
+        "Games & Sports"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a84927e4c610f00389536ec",
-      "phone": "(416) 395-5460",
+      "url": "https://tpl.bibliocommons.com/events/6b24474a3c44772f5f56ee20",
+      "phone": "(416) 393-7744",
       "isRecurring": true,
-      "locationId": "EN"
+      "locationId": "SJ"
     },
     {
       "id": "tpl_6a92f03169166f088b95c91a",
@@ -32870,28 +32844,28 @@
       "locationId": "EB"
     },
     {
-      "id": "tpl_6b36674810e4fca7a499f627",
+      "id": "tpl_6b356d947f817b9f7700f3e9",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club & learn new things, make stuff, meet other kids and have fun! For ages 6-12. NEW! Snacks are offered during the After School Club for participants. Food may contain or have encounter common allergens. Ingredient lists will be available. Information Collection Notice: The personal information on this form is collected by the Toronto Public Library under the Public Libraries Act, sections 20(a), 20(c), and 20(d). The infor",
-      "location": "Thorncliffe",
-      "address": "48 Thorncliffe Park Drive, Toronto",
-      "startDate": "2027-01-29 15:30",
-      "endDate": "2027-01-29 16:30",
+      "title": "Chess Night",
+      "description": "Join us at the Junction Triangle Library to play chess with friends, family, and fellow enthusiasts! Whether you're learning how to play chess for the first time, or have been playing chess for a while, this is a great space to meet other chess players in the area. Players of all ages and strengths are welcome, no previous experience is required. Sets are provided. Drop in. No registration required.",
+      "location": "Junction Triangle",
+      "address": "305 Campbell Avenue, Toronto",
+      "startDate": "2027-01-26 18:00",
+      "endDate": "2027-01-26 20:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Crafts & Hobbies"
+        "Games & Sports"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b36674810e4fca7a499f627",
-      "phone": "(416) 396-3865",
+      "url": "https://tpl.bibliocommons.com/events/6b356d947f817b9f7700f3e9",
+      "phone": "(416) 393-7677",
       "isRecurring": true,
-      "locationId": "TH"
+      "locationId": "JT"
     },
     {
       "id": "tpl_6a888636392e9c02993c09fa",
@@ -34095,28 +34069,28 @@
       "locationId": "RD"
     },
     {
-      "id": "tpl_6b2c397b5730ef40f2992e48",
+      "id": "tpl_6b2c10697825e56fabbf4003",
       "source": "tpl",
-      "title": "Lunar New Year Craft",
-      "description": "Join us for a fun craft to celebrate Lunar New Year! For Children Ages 6-12. &nbsp; Drop In, until capacity is reached.",
-      "location": "Northern District",
-      "address": "40 Orchard View Boulevard, Toronto",
-      "startDate": "2027-02-03 15:45",
-      "endDate": "2027-02-03 16:45",
+      "title": "Sunday Lego Building Challenge",
+      "description": "Free build from your imagination or take on our building challenge! LEGO and extra building supplies provided. Ages 6-12. Drop-in.",
+      "location": "Victoria Village",
+      "address": "184 Sloane Avenue, Toronto",
+      "startDate": "2027-01-31 14:00",
+      "endDate": "2027-01-31 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Culture, Arts & Entertainment"
+        "Games & Sports"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b2c397b5730ef40f2992e48",
-      "phone": "(416) 393-7610",
-      "isRecurring": false,
-      "locationId": "ND"
+      "url": "https://tpl.bibliocommons.com/events/6b2c10697825e56fabbf4003",
+      "phone": "(416) 395-5950",
+      "isRecurring": true,
+      "locationId": "VV"
     },
     {
       "id": "tpl_6a9097582dac6e0037222ec4",
@@ -35346,30 +35320,28 @@
       "locationId": "MAL"
     },
     {
-      "id": "tpl_6ae3645bf4d1423e2ce4e9c7",
+      "id": "tpl_6b1078d1bc2a230033529866",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Wednesday, January 6, 2027: &nbsp;DASH Robots Wednesday,&nbsp;January 13, 2027: Make your own Clay Monster! Wednesday, January 20, 2027: Karaoke! Wednesday, January 27, 2027: DIY Tote Bag De",
-      "location": "Parkdale",
-      "address": "1303 Queen Street West, Toronto",
-      "startDate": "2027-02-10 16:00",
-      "endDate": "2027-02-10 17:00",
+      "title": "Puzzle Pals",
+      "description": "Bring a friend or make a new one at Puzzle Pals!&nbsp; Spend your Sunday afternoon tackling various puzzles including tangrams, matching games, logic puzzles and more! Suitable for children ages 4-12 years old. Drop-in, but space is limited.",
+      "location": "Swansea Memorial",
+      "address": "95 Lavinia Avenue, Toronto",
+      "startDate": "2027-02-07 14:00",
+      "endDate": "2027-02-07 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Culture, Arts & Entertainment",
-        "Writing Groups"
+        "Crafts & Hobbies"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6ae3645bf4d1423e2ce4e9c7",
-      "phone": "(416) 393-7686",
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6b1078d1bc2a230033529866",
+      "phone": "(416) 393-7695",
       "isRecurring": true,
-      "locationId": "PK"
+      "locationId": "SW"
     },
     {
       "id": "tpl_6b2197af4f94b82ff0522e15",
@@ -36581,29 +36553,31 @@
       "locationId": "JS"
     },
     {
-      "id": "tpl_6aea225e30b4d5b2f42ba813",
+      "id": "tpl_6b185a9bd1d542002ccc5ff1",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. For children ages 6-12. Drop-in.&nbsp;",
-      "location": "Kennedy/Eglinton",
-      "address": "2380 Eglinton Avenue East, Toronto",
-      "startDate": "2027-02-19 15:30",
-      "endDate": "2027-02-19 16:30",
+      "title": "Sunday Family Games",
+      "description": "Drop-in&nbsp;each Sunday for family fun&nbsp;exploring a rotation of different activities&nbsp;each week. Rotating weekly activities include: - Board games &&nbsp;Chess - Snap&nbsp;Circuits - Building challenges with&nbsp;Lego, Straw Connectors, Magnetic Tile - Sphero & Dash Robotics",
+      "location": "Woodside Square",
+      "address": "1571 Sandhurst Circle, Toronto",
+      "startDate": "2027-02-14 14:00",
+      "endDate": "2027-02-14 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
+        "Coding & Robotics",
         "Crafts & Hobbies",
-        "Culture, Arts & Entertainment"
+        "Games & Sports",
+        "Science & Engineering"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6aea225e30b4d5b2f42ba813",
-      "phone": "(416) 396-8924",
+      "url": "https://tpl.bibliocommons.com/events/6b185a9bd1d542002ccc5ff1",
+      "phone": "(416) 396-8979",
       "isRecurring": true,
-      "locationId": "KE"
+      "locationId": "WS"
     },
     {
       "id": "tpl_6b11d1ead1d542002ccb1d9a",
@@ -37815,14 +37789,14 @@
       "locationId": "PM"
     },
     {
-      "id": "tpl_6b2c4a82a37c1389156b45eb",
+      "id": "tpl_6b12033b2c76170041d0dab4",
       "source": "tpl",
       "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
-      "location": "St. Clair/Silverthorn",
-      "address": "1748 St. Clair Avenue West, Toronto",
-      "startDate": "2027-02-26 16:15",
-      "endDate": "2027-02-26 17:15",
+      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Registration is required.",
+      "location": "Long Branch",
+      "address": "3500 Lake Shore Boulevard West, Toronto",
+      "startDate": "2027-02-22 15:30",
+      "endDate": "2027-02-22 16:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
@@ -37830,16 +37804,15 @@
       "categories": [
         "Coding & Robotics",
         "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Science & Engineering"
+        "Culture, Arts & Entertainment"
       ],
-      "isDropIn": true,
+      "isDropIn": false,
       "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b2c4a82a37c1389156b45eb",
-      "phone": "(416) 393-7709",
+      "registrationRequired": true,
+      "url": "https://tpl.bibliocommons.com/events/6b12033b2c76170041d0dab4",
+      "phone": "(416) 394-5320",
       "isRecurring": true,
-      "locationId": "SI"
+      "locationId": "LB"
     },
     {
       "id": "tpl_6b2b0f004fc05a4fbf48b98b",
@@ -39057,28 +39030,31 @@
       "locationId": "PU"
     },
     {
-      "id": "tpl_6b22eb9f89c5d52f8360b821",
+      "id": "tpl_6b282fe45730ef40f2986e64",
       "source": "tpl",
-      "title": "Let's Play Board Games! ",
-      "description": "Join us for some tech-free tabletop time on your Sunday afternoon. We've got lots of board games &&nbsp;puzzles for you to play &&nbsp;enjoy! Everyone is welcome. Drop in, no registration required.",
-      "location": "High Park",
-      "address": "228 Roncesvalles Avenue, Toronto",
-      "startDate": "2027-03-07 14:00",
-      "endDate": "2027-03-07 16:00",
+      "title": "After School Club",
+      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages [ 6-12.] Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
+      "location": "Scarborough Civic Centre",
+      "address": "156 Borough Drive, Toronto",
+      "startDate": "2027-03-01 16:00",
+      "endDate": "2027-03-01 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Games & Sports"
+        "Coding & Robotics",
+        "Crafts & Hobbies",
+        "Culture, Arts & Entertainment",
+        "Science & Engineering"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b22eb9f89c5d52f8360b821",
-      "phone": "(416) 393-7671",
+      "url": "https://tpl.bibliocommons.com/events/6b282fe45730ef40f2986e64",
+      "phone": "(416) 396-3599",
       "isRecurring": true,
-      "locationId": "HP"
+      "locationId": "SC"
     },
     {
       "id": "tpl_6b2845c75730ef40f298732d",
@@ -40335,28 +40311,29 @@
       "locationId": "FO"
     },
     {
-      "id": "tpl_6b297504bc2a23003358c650",
+      "id": "tpl_6aea225e30b4d5b2f42ba816",
       "source": "tpl",
-      "title": "Lego Club",
-      "description": "Every Wednesday come out to build, create and use your imagination with LEGO. Enjoy a new building challenge each week. Complete 5 challenges and get a sticker! Drop-in.",
-      "location": "Jones",
-      "address": "118 Jones Avenue, Toronto",
-      "startDate": "2027-03-17 15:30",
-      "endDate": "2027-03-17 17:00",
+      "title": "After School Club",
+      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. For children ages 6-12. Drop-in.&nbsp;",
+      "location": "Kennedy/Eglinton",
+      "address": "2380 Eglinton Avenue East, Toronto",
+      "startDate": "2027-03-12 15:30",
+      "endDate": "2027-03-12 16:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Crafts & Hobbies"
+        "Crafts & Hobbies",
+        "Culture, Arts & Entertainment"
       ],
-      "isDropIn": true,
+      "isDropIn": false,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b297504bc2a23003358c650",
-      "phone": "(416) 393-7715",
+      "url": "https://tpl.bibliocommons.com/events/6aea225e30b4d5b2f42ba816",
+      "phone": "(416) 396-8924",
       "isRecurring": true,
-      "locationId": "JO"
+      "locationId": "KE"
     },
     {
       "id": "tpl_6ae3645bf4d1423e2ce4e9cc",
@@ -41589,31 +41566,28 @@
       "locationId": "SWS"
     },
     {
-      "id": "tpl_6ae4cc3629c3d600333396d3",
+      "id": "tpl_6afdd8070ad4ed003a0411b8",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
-      "location": "Junction Triangle",
-      "address": "305 Campbell Avenue, Toronto",
-      "startDate": "2027-03-31 15:30",
-      "endDate": "2027-03-31 16:30",
+      "title": "Pokémon TCG Club ",
+      "description": "Grab your cards and get your decks ready for a fun-filled Pokémon TCG experience! Whether you are a seasoned Trainer or new to the game, come explore the world of Pokémon, learn how to play the trading card game, discover the newest cards and sets, and enjoy friendly matches with other trainers. Ages 8-12 only (Younger siblings are welcome to attend with a caregiver; quiet activities such as coloring may be provided) Information Collection Notice: The personal information on this form is collect",
+      "location": "Malvern",
+      "address": "30 Sewells Road, Toronto",
+      "startDate": "2027-03-22 17:00",
+      "endDate": "2027-03-22 19:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Science & Engineering"
+        "Games & Sports"
       ],
-      "isDropIn": true,
+      "isDropIn": false,
       "isFull": false,
-      "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6ae4cc3629c3d600333396d3",
-      "phone": "(416) 393-7677",
+      "registrationRequired": true,
+      "url": "https://tpl.bibliocommons.com/events/6afdd8070ad4ed003a0411b8",
+      "phone": "(416) 396-8969",
       "isRecurring": true,
-      "locationId": "JT"
+      "locationId": "MAL"
     },
     {
       "id": "tpl_6b23065e3c44772f5f569af0",
@@ -42862,31 +42836,28 @@
       "locationId": "HC"
     },
     {
-      "id": "tpl_6a92f03169166f088b95c925",
+      "id": "tpl_6b2967af4f94b82ff053a99e",
       "source": "tpl",
       "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages [ 6-12.] Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
-      "location": "Palmerston",
-      "address": "560 Palmerston Avenue, Toronto",
-      "startDate": "2027-04-12 15:30",
-      "endDate": "2027-04-12 16:30",
+      "description": "Looking for something to do after school? Come out to our After School Club every Tuesday and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Drop in. No registration required. Snacks are offered during the After School Club for participants. Food may contain or have come into contact with common allergens. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
+      "location": "Jones",
+      "address": "118 Jones Avenue, Toronto",
+      "startDate": "2027-04-06 15:30",
+      "endDate": "2027-04-06 16:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Science & Engineering"
+        "Crafts & Hobbies"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6a92f03169166f088b95c925",
-      "phone": "(416) 393-7680",
+      "url": "https://tpl.bibliocommons.com/events/6b2967af4f94b82ff053a99e",
+      "phone": "(416) 393-7715",
       "isRecurring": true,
-      "locationId": "PM"
+      "locationId": "JO"
     },
     {
       "id": "tpl_6b12033b2c76170041d0dab9",
@@ -44146,31 +44117,29 @@
       "locationId": "TA"
     },
     {
-      "id": "tpl_6b185a9bd1d542002ccc5ffa",
+      "id": "tpl_6b242af6c3c08a00336cc009",
       "source": "tpl",
-      "title": "Sunday Family Games",
-      "description": "Drop-in&nbsp;each Sunday for family fun&nbsp;exploring a rotation of different activities&nbsp;each week. Rotating weekly activities include: - Board games &&nbsp;Chess - Snap&nbsp;Circuits - Building challenges with&nbsp;Lego, Straw Connectors, Magnetic Tile - Sphero & Dash Robotics",
-      "location": "Woodside Square",
-      "address": "1571 Sandhurst Circle, Toronto",
-      "startDate": "2027-04-25 14:00",
-      "endDate": "2027-04-25 15:00",
+      "title": "Board Game Cafe",
+      "description": "Play a board game or complete a puzzle, and socialize! Drop-in.",
+      "location": "Wychwood",
+      "address": "1431 Bathurst Street, Toronto",
+      "startDate": "2027-04-18 14:00",
+      "endDate": "2027-04-18 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
         "Crafts & Hobbies",
-        "Games & Sports",
-        "Science & Engineering"
+        "Culture, Arts & Entertainment"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b185a9bd1d542002ccc5ffa",
-      "phone": "(416) 396-8979",
+      "url": "https://tpl.bibliocommons.com/events/6b242af6c3c08a00336cc009",
+      "phone": "(416) 393-7683",
       "isRecurring": true,
-      "locationId": "WS"
+      "locationId": "WY"
     },
     {
       "id": "tpl_6b1078d1bc2a230033529870",
@@ -45430,32 +45399,28 @@
       "locationId": "MI"
     },
     {
-      "id": "tpl_6b2983c615b7b8713db62e43",
+      "id": "tpl_6b2989903c44772f5f57d6e3",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors.",
-      "location": "Alderwood",
-      "address": "2 Orianna Drive, Toronto",
-      "startDate": "2027-05-07 15:30",
-      "endDate": "2027-05-07 16:30",
+      "title": "Craft-erday",
+      "description": "Join us for a day of fun and crafts. Partake in a new and engaging craft every Saturday from 9:30am - 4:30pm. Drop-in and self-serve. For pre-school and school-aged children and their caregivers.",
+      "location": "Jones",
+      "address": "118 Jones Avenue, Toronto",
+      "startDate": "2027-05-01 09:30",
+      "endDate": "2027-05-01 16:30",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
-        "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Games & Sports",
-        "Science & Engineering"
+        "Crafts & Hobbies"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b2983c615b7b8713db62e43",
-      "phone": "(416) 394-5310",
+      "url": "https://tpl.bibliocommons.com/events/6b2989903c44772f5f57d6e3",
+      "phone": "(416) 393-7715",
       "isRecurring": true,
-      "locationId": "AD"
+      "locationId": "JO"
     },
     {
       "id": "tpl_6a888636392e9c02993c0a05",
@@ -46714,31 +46679,29 @@
       "locationId": "AN"
     },
     {
-      "id": "tpl_6b0dd2e8821b6e002c0d4157",
+      "id": "tpl_6b1ad966bc2a230033564091",
       "source": "tpl",
-      "title": "After School Club",
-      "description": "Looking for something to do after school? Come out to our After School Club and learn new things, make stuff, meet other kids and have fun! For ages 6-12. Snacks are offered during the After School Club for participants. Ingredient lists will be available. Snacks are generously supported, in part, by donors. Information Collection Notice: The personal information on this form is collected by the Toronto Public Library under the Public Libraries Act, sections 20(a), 20(c), and 20(d). The informat",
-      "location": "Hillcrest",
-      "address": "5801 Leslie Street, Toronto",
-      "startDate": "2027-05-20 15:30",
-      "endDate": "2027-05-20 16:30",
+      "title": "Chess Club",
+      "description": "Drop in for a casual game of chess in a welcoming environment. Improve your chess skills or learn how to play. Sets are provided. All ages. Drop-in.",
+      "location": "Richview",
+      "address": "1806 Islington Avenue, Toronto",
+      "startDate": "2027-05-13 16:00",
+      "endDate": "2027-05-13 17:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Coding & Robotics",
         "Crafts & Hobbies",
-        "Culture, Arts & Entertainment",
-        "Science & Engineering"
+        "Games & Sports"
       ],
-      "isDropIn": false,
+      "isDropIn": true,
       "isFull": false,
-      "registrationRequired": true,
-      "url": "https://tpl.bibliocommons.com/events/6b0dd2e8821b6e002c0d4157",
-      "phone": "(416) 395-5830",
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6b1ad966bc2a230033564091",
+      "phone": "(416) 394-5120",
       "isRecurring": true,
-      "locationId": "HIL"
+      "locationId": "RI"
     },
     {
       "id": "tpl_6a920995392e9c02993ce4b9",
@@ -48003,28 +47966,29 @@
       "locationId": "HIL"
     },
     {
-      "id": "tpl_6b2989fb3c44772f5f57d738",
+      "id": "tpl_6b143a06a2cc91003a543b4a",
       "source": "tpl",
-      "title": "Craft-ernoon",
-      "description": "Join us for Sunday crafts. Different activity each week. Sundays 12-4:30 pm. Drop-in. &nbsp;​​",
-      "location": "Jones",
-      "address": "118 Jones Avenue, Toronto",
-      "startDate": "2027-06-06 12:00",
-      "endDate": "2027-06-06 16:30",
+      "title": "Creative Circle",
+      "description": "Drop by to make new friends, colour, play with Lego, games, puzzles and more! Drop In. No Registration Required",
+      "location": "Armour Heights",
+      "address": "2140 Avenue Road, Toronto",
+      "startDate": "2027-05-30 14:00",
+      "endDate": "2027-05-30 15:00",
       "isFree": true,
       "fee": "Free",
       "ageGroup": "6-12",
       "ages": "Ages 6-12",
       "categories": [
-        "Crafts & Hobbies"
+        "Crafts & Hobbies",
+        "Culture, Arts & Entertainment"
       ],
       "isDropIn": true,
       "isFull": false,
       "registrationRequired": false,
-      "url": "https://tpl.bibliocommons.com/events/6b2989fb3c44772f5f57d738",
-      "phone": "(416) 393-7715",
+      "url": "https://tpl.bibliocommons.com/events/6b143a06a2cc91003a543b4a",
+      "phone": "(416) 395-5430",
       "isRecurring": true,
-      "locationId": "JO"
+      "locationId": "AH"
     },
     {
       "id": "tpl_6b188006821b6e002c10fe8e",
@@ -49288,6 +49252,30 @@
       "phone": "(416) 393-7709",
       "isRecurring": true,
       "locationId": "SI"
+    },
+    {
+      "id": "tpl_6b2b0f004fc05a4fbf48b99a",
+      "source": "tpl",
+      "title": "Game on! Board Game Playtime",
+      "description": "Join us for a fun-filled day of board games and puzzles! Play your favourites or try something new! Brings your friends and family or meet new people at the library. Games available for use in the Children's Area. Available games include: Ball Fall Jumbo (Ages 3+), STEM Pretend Flower Garden Toy Set (Ages 3-6),&nbsp;Operation (Ages 6+),&nbsp;STEM Road Builder Game (Ages 4-8),&nbsp;Dinosaur Tetra Tower Balance Stacking Blocks Game (Ages 6+) Available puzzles include:&nbsp;Giant World Map Puzzle (",
+      "location": "Mimico Centennial",
+      "address": "47 Station Road, Toronto",
+      "startDate": "2027-06-12",
+      "endDate": "2027-06-12",
+      "isFree": true,
+      "fee": "Free",
+      "ageGroup": "6-12",
+      "ages": "Ages 6-12",
+      "categories": [
+        "Games & Sports"
+      ],
+      "isDropIn": true,
+      "isFull": false,
+      "registrationRequired": false,
+      "url": "https://tpl.bibliocommons.com/events/6b2b0f004fc05a4fbf48b99a",
+      "phone": "(416) 394-5330",
+      "isRecurring": true,
+      "locationId": "MI"
     },
     {
       "id": "tpl_6a89c44b29a7dd0d6745c19b",
@@ -51141,7 +51129,7 @@
         "Audio & Visual"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b08ac602c76170041cf2b17",
       "phone": "(416) 393-7666",
@@ -52515,7 +52503,7 @@
         "Crafts & Hobbies"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b0f2651dd9a8c0062774075",
       "phone": "(416) 396-8910",
