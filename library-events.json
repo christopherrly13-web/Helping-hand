@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T21:38:51.111Z",
+  "lastUpdated": "2027-01-02T05:24:23.676Z",
   "totalEvents": 2550,
   "source": "Toronto Public Library",
   "events": [
@@ -54909,7 +54909,7 @@
         "Crafts & Hobbies"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b16fa0681a48c1d779a05cb",
       "phone": "(416) 393-7748",
