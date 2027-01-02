@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T05:24:23.676Z",
+  "lastUpdated": "2027-01-02T13:16:29.685Z",
   "totalEvents": 2550,
   "source": "Toronto Public Library",
   "events": [
@@ -25822,7 +25822,7 @@
         "3D Printing"
       ],
       "isDropIn": false,
-      "isFull": false,
+      "isFull": true,
       "registrationRequired": true,
       "url": "https://tpl.bibliocommons.com/events/6b22e506357d162f6abc398a",
       "phone": "(416) 394-5120",
